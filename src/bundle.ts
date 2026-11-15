@@ -108,6 +108,15 @@ export interface BundleFuel {
   source?: SourceRef;
 }
 
+export interface BundleEnergyMix {
+  /** Tabelle M */
+  carrier: string;
+  /** Anteil am Energiemix in % (2,1 Stellen). */
+  pct: number;
+  /** CO2-Emissionsfaktor dieses Energieträgers in kg/kWh, falls geliefert. */
+  factor?: number;
+}
+
 export interface BundleCost {
   /** Tabelle K */
   costKey: string;
@@ -129,7 +138,23 @@ export interface BundleCost {
   /** K Feld 15: laufende Nummer der Brennstoffart (B Feld 23); 0 = kein Brennstoff → null. */
   fuelSeq?: number | null;
   quantity?: number | null;
+  /** K Feld 19: CO2-Emissionsmenge in kg. */
   co2Kg?: number | null;
+  /** K Feld 17: Emissionsart ('01' = Faktor mit 3, '02' = mit 6 Nachkommastellen); fehlt, wenn leer. */
+  emissionKind?: string;
+  /** K Feld 18: CO2-Emissionsfaktor in kg/kWh; fehlt, wenn leer. */
+  co2Factor?: number;
+  /** K Feld 20: CO2-Kosten brutto in Euro (in 03.09 ohne brutto/netto); fehlt, wenn leer. */
+  co2CostGross?: number;
+  /** K Feld 21: CO2-Kosten netto in Euro; fehlt, wenn leer. */
+  co2CostNet?: number;
+  /**
+   * K Felder 22–39: Energiemix (Energieträger Tabelle M, Anteil in %, optional
+   * CO2-Faktor kg/kWh). Leere Paare sind weggelassen; ein einzelner Energieträger
+   * ohne Anteil gilt als 100 % (der Standard verzichtet dann auf die Angabe).
+   * Fehlt, wenn kein Paar gefüllt ist.
+   */
+  energyMix?: BundleEnergyMix[];
   /** Erweiterung: K-Satz Feld 8 (E, H, W, K, A, B). */
   scope?: string;
   /** Erweiterung: K-Satz Feld 16. */
@@ -453,6 +478,7 @@ export function bundleFromBved(files: ParsedBvedFile[]): MasterDataBundle {
         source: src(x),
       });
     }
+    const mix = energyMix(f, costKey, src(x), findings);
     b.costs.push({
       costKey,
       ...(str(f['costLabel']) ? { label: str(f['costLabel'])! } : {}),
@@ -466,12 +492,60 @@ export function bundleFromBved(files: ParsedBvedFile[]): MasterDataBundle {
       fuelSeq: seq ? seq : null,
       quantity: num(f['quantity']),
       co2Kg: num(f['co2Kg'] ?? null),
+      ...(str(f['emissionKind'] ?? null) ? { emissionKind: str(f['emissionKind'])! } : {}),
+      ...(num(f['co2Factor'] ?? null) !== null ? { co2Factor: num(f['co2Factor'])! } : {}),
+      ...(num(f['co2CostGross'] ?? null) !== null ? { co2CostGross: num(f['co2CostGross'])! } : {}),
+      ...(num(f['co2CostNet'] ?? null) !== null ? { co2CostNet: num(f['co2CostNet'])! } : {}),
+      ...(mix.length > 0 ? { energyMix: mix } : {}),
       ...(str(f['costScope']) ? { scope: str(f['costScope'])! } : {}),
       ...(str(f['usageGroup'] ?? null) ? { usageGroup: str(f['usageGroup'])! } : {}),
       source: src(x),
     });
   }
   return b;
+}
+
+/**
+ * Energiemix aus den sechs Gruppen K 22–39 (Energieträger, Anteil, Faktor).
+ * Gruppen ohne Energieträger fallen weg. Ein einzelner Energieträger ohne
+ * Anteil gilt als 100 %; bei mehreren ist ein fehlender Anteil ein Befund
+ * (`bved_energy_mix_pct_missing`, die Gruppe fällt weg), eine Summe ungleich
+ * 100 ebenfalls (`bved_energy_mix_sum`, die Werte bleiben).
+ */
+function energyMix(f: Record<string, FieldValue>, costKey: string, source: SourceRef, findings: Finding[]): BundleEnergyMix[] {
+  const raw: { carrier: string; pct: number | null; factor: number | null }[] = [];
+  for (let i = 1; i <= 6; i++) {
+    const carrier = str(f[`mix${i}Carrier`] ?? null);
+    if (!carrier) continue;
+    raw.push({ carrier, pct: num(f[`mix${i}Pct`] ?? null), factor: num(f[`mix${i}Factor`] ?? null) });
+  }
+  const out: BundleEnergyMix[] = [];
+  for (const r of raw) {
+    let pct = r.pct;
+    if (pct === null) {
+      if (raw.length === 1) pct = 100;
+      else {
+        findings.push({
+          severity: 'warning',
+          code: 'bved_energy_mix_pct_missing',
+          message: `Kostenart ${costKey}: Energieträger ${r.carrier} ohne Anteil im Energiemix`,
+          source,
+        });
+        continue;
+      }
+    }
+    out.push({ carrier: r.carrier, pct, ...(r.factor !== null ? { factor: r.factor } : {}) });
+  }
+  const sum = round(out.reduce((a, c) => a + c.pct, 0), 1);
+  if (out.length > 0 && sum !== 100) {
+    findings.push({
+      severity: 'warning',
+      code: 'bved_energy_mix_sum',
+      message: `Kostenart ${costKey}: Anteile im Energiemix ergeben ${sum} % statt 100 %`,
+      source,
+    });
+  }
+  return out;
 }
 
 const VAT_RATES = [0, 7, 19];

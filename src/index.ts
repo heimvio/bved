@@ -35,6 +35,7 @@ export type {
   BundleOccupancy,
   BundleFuel,
   BundleCost,
+  BundleEnergyMix,
   ShareCategory,
 } from './bundle.js';
 export { bundleFromBved, mergeBundles, emptyBundle, deriveVatRate } from './bundle.js';

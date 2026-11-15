@@ -56,6 +56,8 @@ Each record is `{ type, version, line, fields }`. Field values are typed by the 
 
 In the bundle, each fuel (B record) carries its sequence number `seq` (B field 23), the calorific value or annual performance factor `calorificValue` (field 9), opening and closing stock with date, quantity, gross and net (fields 10–17), the hot water figures `hotWaterTemp`/`hotWaterVolume`/`hotWaterPct` (fields 18–20) and the meter fields `meterNo`/`meterConsumption`/`meterStart`/`meterEnd` (fields 30–33). Each cost (K record) carries `fuelSeq` (field 15, `0` → `null`) and a `vatRate` derived from gross and net — the standard has no VAT field: `(gross/net − 1)·100` to one decimal, snapped to 0, 7 or 19 within ±0.5, otherwise kept as computed with an info finding `bved_vat_rate_derived` (`deriveVatRate(gross, net)` is exported).
 
+A K record with CO2 data also carries `emissionKind` (field 17, `'01'`/`'02'`), `co2Factor` in kg/kWh (field 18, decimals by emission kind), `co2Kg` (field 19), `co2CostGross`/`co2CostNet` (fields 20–21) and `energyMix` — the filled groups of fields 22–39 as `{ carrier, pct, factor? }` (carrier from table M; empty groups are dropped). The new keys are absent when the fields are empty. A single carrier without a share counts as 100 %; with several carriers a missing share (`bved_energy_mix_pct_missing`, group dropped) or shares not adding up to 100 (`bved_energy_mix_sum`) are warnings.
+
 Problems are reported as findings (`{ severity, code, message, source: { file, row, field } }`), for example `bved_line_length`, `bved_required_missing`, `bved_numeric_invalid`, `bved_unknown_record`, `bved_version_unsupported`, `bved_encoding_utf8`.
 
 ## Writing

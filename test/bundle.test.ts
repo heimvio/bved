@@ -1,6 +1,7 @@
 import { describe, expect, it } from 'vitest';
-import { bundleFromBved, bundleFromCsv, mergeBundles, parseBvedFile, sha256Hex } from '../src/index.js';
-import { golden, goldenCsv } from './helpers.js';
+import { bundleFromBved, bundleFromCsv, mergeBundles, parseBvedFile, sha256Hex, writeBvedFile } from '../src/index.js';
+import type { BvedRecord, FieldValue } from '../src/index.js';
+import { golden, goldenCsv, GOLDEN_AT } from './helpers.js';
 
 function goldenBundle() {
   const files = ['DTM310', 'DTK310'].map((p) => {
@@ -126,5 +127,92 @@ describe('mergeBundles', () => {
     expect(m.units[0]!.areaSqm).toBe(65.5);
     expect(m.occupancies).toHaveLength(a.occupancies.length);
     expect(m.findings.filter((f) => f.code.startsWith('bundle_')).map((f) => f.code)).toEqual(['bundle_property_conflict', 'bundle_unit_conflict']);
+  });
+});
+
+describe('bundleFromBved — CO2-Felder und Energiemix des K-Satzes (0.1.0-dev.4)', () => {
+  const base = { customerNo: '4711', providerRef: '1234567890000', billingPeriod: '2025-01-01/2025-12-31' };
+  const k = (fields: Record<string, FieldValue>): BvedRecord => ({
+    type: 'K',
+    version: '03.10',
+    line: 0,
+    fields: { ...base, costKey: '201', costScope: 'E', invoiceDate: '2025-03-15', quantity: 3400, gross: 3570, net: 3000, taxServiceKey: '00', fuelSeq: 0, ...fields },
+  });
+  const roundTrip = (records: BvedRecord[]) => {
+    const file = writeBvedFile('DTK', records, GOLDEN_AT);
+    return bundleFromBved([parseBvedFile(file.name, file.bytes)]);
+  };
+
+  it('Golden: K 17–21 und Mix aus dem ersten K-Satz, Kaltwasser ohne', () => {
+    const c = goldenBundle().costs[0]!;
+    expect(c).toMatchObject({
+      emissionKind: '01',
+      co2Factor: 0.201,
+      co2Kg: 30150,
+      co2CostGross: 1640.16,
+      co2CostNet: 1378.29,
+      energyMix: [{ carrier: '04', pct: 100 }],
+    });
+    expect(goldenBundle().costs[5]!.energyMix).toBeUndefined();
+  });
+
+  it('Rundlauf Export → Einlesen: Emissionsart, Faktor, Menge, Kosten, Mix', () => {
+    const b = roundTrip([
+      k({
+        emissionKind: '02',
+        co2Factor: 0.201123,
+        co2Kg: 683.82,
+        co2CostGross: 37.08,
+        co2CostNet: 31.16,
+        mix1Carrier: '04',
+        mix1Pct: 60,
+        mix1Factor: 0.201,
+        mix2Carrier: '06',
+        mix2Pct: 40,
+        mix4Carrier: '03',
+        mix4Pct: 0,
+      }),
+    ]);
+    expect(b.costs[0]).toMatchObject({
+      emissionKind: '02',
+      co2Factor: 0.201123,
+      co2Kg: 683.82,
+      co2CostGross: 37.08,
+      co2CostNet: 31.16,
+      energyMix: [
+        { carrier: '04', pct: 60, factor: 0.201 },
+        { carrier: '06', pct: 40 },
+        { carrier: '03', pct: 0 },
+      ],
+    });
+    expect(b.findings.filter((f) => f.code.startsWith('bved_energy_mix'))).toEqual([]);
+  });
+
+  it('Emissionsart 01: Faktor mit drei Nachkommastellen', () => {
+    const b = roundTrip([k({ emissionKind: '01', co2Factor: 0.247 })]);
+    expect(b.costs[0]).toMatchObject({ emissionKind: '01', co2Factor: 0.247 });
+  });
+
+  it('ohne CO2-Felder: keine neuen Schlüssel, Kosten unverändert', () => {
+    const b = roundTrip([k({})]);
+    const c = b.costs[0]!;
+    for (const key of ['emissionKind', 'co2Factor', 'co2CostGross', 'co2CostNet', 'energyMix']) expect(key in c).toBe(false);
+    expect(c).toMatchObject({ costKey: '201', gross: 3570, net: 3000, vatRate: 19, co2Kg: null, fuelSeq: null });
+    expect(b.findings).toEqual([]);
+  });
+
+  it('ein Energieträger ohne Anteil gilt als 100 %', () => {
+    const b = roundTrip([k({ mix1Carrier: '04' })]);
+    expect(b.costs[0]!.energyMix).toEqual([{ carrier: '04', pct: 100 }]);
+    expect(b.findings).toEqual([]);
+  });
+
+  it('Befunde: fehlender Anteil bei mehreren Trägern, Summe ungleich 100', () => {
+    const b = roundTrip([k({ mix1Carrier: '04', mix1Pct: 70, mix2Carrier: '06' })]);
+    expect(b.costs[0]!.energyMix).toEqual([{ carrier: '04', pct: 70 }]);
+    expect(b.findings.map((f) => [f.code, f.severity])).toEqual([
+      ['bved_energy_mix_pct_missing', 'warning'],
+      ['bved_energy_mix_sum', 'warning'],
+    ]);
   });
 });
