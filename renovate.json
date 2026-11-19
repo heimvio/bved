@@ -1,0 +1,23 @@
+{
+  "$schema": "https://docs.renovatebot.com/renovate-schema.json",
+  "extends": ["config:recommended", ":dependencyDashboard"],
+  "description": [
+    "Renovate merged nie selbst. Patch/Minor kommen in EINEN Sammel-PR, den der Workflow test prueft; gemergt wird von Hand.",
+    "Majors entstehen nur nach Haken im Dependency Dashboard."
+  ],
+  "automerge": false,
+  "platformAutomerge": false,
+  "ignorePresets": ["group:monorepos"],
+  "packageRules": [
+    {
+      "description": "Patch und Minor: ein Sammel-PR",
+      "matchUpdateTypes": ["patch", "minor"],
+      "groupName": "sammel-updates"
+    },
+    {
+      "description": "Major: nur nach Freigabe im Dashboard",
+      "matchUpdateTypes": ["major"],
+      "dependencyDashboardApproval": true
+    }
+  ]
+}
