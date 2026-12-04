@@ -323,15 +323,10 @@ export function bundleFromBved(files: ParsedBvedFile[]): MasterDataBundle {
     g.sort((x, y) => String(period(x.rec.fields['occupancyPeriod'])?.start ?? '').localeCompare(String(period(y.rec.fields['occupancyPeriod'])?.start ?? '')));
     const first = g[0]!;
     const refs = [...new Set(g.map((x) => str(x.rec.fields['clientRef'])!))];
+    // Mehrere Ordnungsbegriffe je Wohnung sind der Normalfall beim Nutzerwechsel
+    // (je Nutzer ein eigener, z. B. .01/.02); jeder Nutzer behält seinen als
+    // externalRef, die Wohnung nimmt den des ersten Nutzers. Kein Befund.
     const unitRef = refs[0]!;
-    if (refs.length > 1) {
-      findings.push({
-        severity: 'warning',
-        code: 'bved_unit_ref_ambiguous',
-        message: `Wohnung ${key.slice(1)}: mehrere Ordnungsbegriffe (${refs.join(', ')}); Schlüssel der Wohnung ist „${unitRef}“`,
-        source: src(first),
-      });
-    }
     const unit: BundleUnit = { externalRef: unitRef, shares: [], source: src(first) };
     if (key.startsWith('#')) unit.bvedUnitNo = Number(key.slice(1));
     const latest = g[g.length - 1]!.rec.fields;

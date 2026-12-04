@@ -71,8 +71,8 @@ describe('bundleFromBved', () => {
     expect(b.occupancies[0]!.address).toEqual({ street: 'Musterstraße 12', postalCode: '12345', city: 'Musterstadt', country: 'DEU' });
   });
 
-  it('Befund: Wohnung mit Nutzerwechsel und zwei Ordnungsbegriffen', () => {
-    expect(b.findings.map((f) => [f.code, f.severity])).toEqual([['bved_unit_ref_ambiguous', 'warning']]);
+  it('Nutzerwechsel mit zwei Ordnungsbegriffen ist kein Befund', () => {
+    expect(b.findings).toEqual([]);
   });
 
   it('Brennstoff und Kosten', () => {
