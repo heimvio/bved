@@ -8,7 +8,9 @@ TypeScript library for the **bved data exchange standard 3.10** (*Standard-Daten
 - Tolerant reading of versions 03.00–03.10, UTF-8 detection, findings instead of exceptions.
 - Builds a neutral **master data bundle** from bved files (L/M/B/K) **or from CSV exports** (column mapping with presets, encoding and delimiter detection, several files merged into one import).
 - Builds outbound deliveries (A, D, E835, E898) when you act as the billing service.
-- No Node.js APIs in the library: runs in Node ≥ 20 and in the browser. The only dependency is [`fflate`](https://github.com/101arrowz/fflate) for zip files.
+- Converts between the files and the messages of the **bved REST APIs** (billing-unit-data, on-site-roles, billing-input, billing-result).
+- Validates REST messages against the bved OpenAPI files **you download yourself** (`@heimvio/bved/schema`).
+- No Node.js APIs in the library: runs in Node ≥ 20 and in the browser. The main entry only needs [`fflate`](https://github.com/101arrowz/fflate) for zip files; Ajv and yaml are loaded by `@heimvio/bved/schema` alone.
 
 > **Not affiliated with bved e.V.** This is an independent implementation by [heimvio](https://heimvio.de). "bved" and "ARGE HeiWaKo" are names of their respective owners. The specification itself is published by the Bundesverband für Energie- und Wasserdatenmanagement e.V. at [bved.info](https://www.bved.info/) — read it before relying on this library; where this code and the specification disagree, the specification wins (please open an issue).
 
@@ -94,6 +96,74 @@ const zip = zipFiles(files);
 
 The writer never truncates silently: a value that does not fit throws `BvedWriteError`. Characters outside ISO 8859-15 become `?`.
 
+## REST APIs
+
+In all bved APIs the metering service is the server and the property management software is the client. `API_VERSIONS` names the versions this release was built against: billing-unit-data 1.0.3, on-site-roles 2.0.3, billing-input 1.1.0, billing-result 1.0.3. This package converts messages; HTTP, OAuth and the decision to validate or send are up to you.
+
+### Property management → metering service
+
+```ts
+import { operationsFromZip, zipFromOperations, bundleFromOperations, hasErrors } from '@heimvio/bved';
+
+const { operations, context, findings } = operationsFromZip(zipBytes); // DTM + DTK
+if (!operations || !context || hasErrors(findings)) throw new Error('do not send');
+
+operations.setup;        // billing-unit-data: sendSetup
+operations.onSiteRoles;  // on-site-roles: one message per residential unit
+operations.billingInput; // billing-input: { periodTo, body }, null without costs
+
+const { zip } = zipFromOperations(operations, context, new Date()); // and back
+const bundle = bundleFromOperations(operations, context);           // same bundle as from files
+```
+
+`operationsFromExport` / `exportFromOperations` do the same for the record form `BvedExportData`, and `buildExport` writes that form as DTM and DTK files plus zip.
+
+Files and APIs do not carry the same data. Whatever has no counterpart is reported as a finding `bved_api_*`, never dropped silently. The main gaps:
+
+- Files → API: hot water temperature, volume and share, and main meter readings (B record) have no field in billing-input.
+- API → files: e-mail, phone, bank account and consumption information contracts have no field in the files; direct costs are an error.
+- The files have no stable number per residential unit. If you have one, set `residentialunitPmnumber` yourself before sending.
+
+`apiCostKey(tableK, scope)` and `fileCostKey(apiKey)` map cost keys. Where the published mapping looks wrong or incomplete, the decision is explained at the top of `src/api/cost-keys.ts`.
+
+### Metering service → property management
+
+```ts
+import { resultFromOutbound, importFromResult, resultDocuments } from '@heimvio/bved';
+
+const { result, findings } = resultFromOutbound(outboundData);             // billing-result message
+const payload = importFromResult(result, { customerNo: '4711' });          // lines per unit and cost key
+const documents = resultDocuments(result);                                 // ids to fetch from the documents API
+```
+
+billing-result reports costs per cost block, not per cost key (`COST_BLOCK_BY_KEY`, `COST_KEY_BY_BLOCK`). Cold water for hot water (232/233) is therefore part of `HOT_WATER` and comes back as 235, and CO2 costs are per recipient instead of per cost key. A result that only has a total block is reported as an error. Only EUR is supported.
+
+### Validating messages
+
+This repository contains no bved specification files and nothing generated from them. Download the OpenAPI files from [bved.info](https://www.bved.info/) and generate the schemas for your own use; do not redistribute them.
+
+```sh
+npx bved-schema ./specs --out ./generated   # <api>.schema.json, <api>.types.ts, manifest.json (version, SHA-256)
+```
+
+```ts
+import { createValidator, parseJsonBody, toBvedMessages } from '@heimvio/bved/schema';
+import bud from './generated/bud.schema.json' with { type: 'json' };
+
+const validator = createValidator([bud]); // throws if a schema does not compile
+const body = parseJsonBody(bytes, { maxBytes: 1_000_000 });
+if (body.ok) {
+  const res = validator.validate({ api: 'bud', operationId: 'sendSetup', part: 'request' }, body.data, { mode: 'in' });
+  // res.ok, toBvedMessages(res.messages) for the 400 response, res.unknownFields for your log
+}
+```
+
+API ids are `bud`, `osr`, `osr-1` (version 1.x), `bi`, `br`, `documents` and `consumption-data`. Mode `in` tolerates unknown fields and lists them; mode `out` treats them as errors. Ajv compiles schemas at runtime, so in a browser the content security policy must allow `unsafe-eval`.
+
+### Test data
+
+`fixtures/bved-api/` holds four synthetic scenarios (gas, oil, heat pump, hybrid) with the messages in both directions, and a few error cases. They ship with the package: `@heimvio/bved/fixtures/gas/1-setup.json`.
+
 ## CSV master data
 
 ```ts
@@ -116,11 +186,17 @@ A mapping (`CsvMapping`) assigns each column header to a target field and is pla
 - bved: [bved.info](https://www.bved.info/) — *Standard-Datenaustausch Version 3.10, dritte Erweiterung* (September 2025) and Tabelle U (provider keys, separate document, state 16.09.2026).
 - Cross-checked against test cases of [ArgeHeiwako.NET](https://github.com/me-software/ArgeHeiwako.NET) (MIT, me-software) for A, E835 and E898.
 
+## Versioning
+
+The version follows the file standard: `3.10.x` implements bved 3.10, and the last number counts releases of this package. Each REST API has its own version, see `API_VERSIONS`. Since the first two numbers belong to the standard, a `3.10.x` release may contain breaking changes; pin the exact version and read the [changelog](CHANGELOG.md).
+
 ## Development
 
 ```sh
 npm install
 npm test        # vitest
+BVED_SPEC_DIR=/path/to/specs npm test   # also checks against the bved OpenAPI files
+UPDATE_FIXTURES=1 npm test             # rewrites fixtures/bved-api
 npm run build   # regenerates src/tables/generated.ts from the JSON tables, then tsc
 ```
 

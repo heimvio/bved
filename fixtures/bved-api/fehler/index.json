@@ -1,0 +1,37 @@
+[
+  {
+    "case": "zu-viele-wohnungen",
+    "file": "zu-viele-wohnungen/1-setup.json",
+    "base": "gas",
+    "schemaValid": true,
+    "expected": "Das Setup nennt drei Wohnungen, die Liegenschaft hat zwei."
+  },
+  {
+    "case": "unbekannte-wohnung",
+    "file": "unbekannte-wohnung/2-nutzer.json",
+    "base": "gas",
+    "schemaValid": true,
+    "expected": "Wohnung 0099 gibt es in der Liegenschaft nicht."
+  },
+  {
+    "case": "luecke-zwischen-nutzern",
+    "file": "luecke-zwischen-nutzern/2-nutzer.json",
+    "base": "gas",
+    "schemaValid": true,
+    "expected": "In Wohnung 0001 fehlt vom 2025-04-01 bis 2025-04-30 ein Nutzer oder Leerstand."
+  },
+  {
+    "case": "falsche-kostengruppe",
+    "file": "falsche-kostengruppe/3-auftrag.json",
+    "base": "gas",
+    "schemaValid": false,
+    "expected": "Kaltwasser (2.0.3) steht bei den Heiznebenkosten; erlaubt sind dort nur die Gruppen 4, 5 und 6."
+  },
+  {
+    "case": "zweites-send",
+    "file": "zweites-send/3-auftrag.json",
+    "base": "gas",
+    "schemaValid": true,
+    "expected": "Nach gas/3-auftrag.json gesendet: Für den Zeitraum liegt schon ein Auftrag vor, dieser hat einen anderen Betrag."
+  }
+]

@@ -1,0 +1,134 @@
+{
+  "currency": "EUR",
+  "customer_no": "12802",
+  "findings": [],
+  "period_end": "2025-12-31",
+  "period_start": "2025-01-01",
+  "property_id": "5eed0002-0000-0000-0000-000000000010",
+  "property_name": "Real - Öl",
+  "property_ref": "128000002",
+  "provider_key": "33",
+  "provider_name": "Messdienst M128",
+  "records": {
+    "B": [
+      {
+        "fields": {
+          "billingPeriod": "2025-01-01/2025-12-31",
+          "calorificValue": 10.0,
+          "endStockDate": "2025-12-31",
+          "endStockGross": 3050.0,
+          "endStockNet": 2563.03,
+          "endStockQty": 3000.0,
+          "fuelKey": "111",
+          "fuelSeq": 1,
+          "hotWaterPct": 20.0,
+          "hotWaterTemp": 60.0,
+          "hotWaterVolume": 40.0,
+          "startStockDate": "2025-01-01",
+          "startStockGross": 3600.0,
+          "startStockNet": 3025.21,
+          "startStockQty": 4000.0
+        }
+      }
+    ],
+    "K": [
+      {
+        "fields": {
+          "co2CostGross": 174.1,
+          "co2CostNet": 146.3,
+          "co2Factor": 0.266,
+          "co2Kg": 2660.0,
+          "costKey": "203",
+          "costScope": "E",
+          "emissionKind": "02",
+          "fuelSeq": 1,
+          "gross": 1200.0,
+          "invoiceDate": "2025-03-01",
+          "net": 1008.4,
+          "quantity": 1000.0,
+          "taxServiceKey": "00"
+        }
+      },
+      {
+        "fields": {
+          "co2CostGross": 174.1,
+          "co2CostNet": 146.3,
+          "co2Factor": 0.266,
+          "co2Kg": 2660.0,
+          "costKey": "203",
+          "costScope": "E",
+          "emissionKind": "02",
+          "fuelSeq": 1,
+          "gross": 1300.0,
+          "invoiceDate": "2025-09-01",
+          "net": 1092.44,
+          "quantity": 1000.0,
+          "taxServiceKey": "00"
+        }
+      }
+    ],
+    "L": [
+      {
+        "fields": {
+          "billingPeriod": "2025-01-01/2025-12-31",
+          "city": "Heidelberg",
+          "laborFlag": 0,
+          "objectNo": "Real - Öl",
+          "postalCode": "69115",
+          "riskFlag": 0,
+          "street": "Ölweg 3",
+          "totalArea": 150.0,
+          "vatMode": 3,
+          "weg": 0
+        }
+      }
+    ],
+    "M": [
+      {
+        "fields": {
+          "addressFlag": 1,
+          "allocation1Key": "035",
+          "allocation1Shares": 2.0,
+          "changeFeeFlag": 0,
+          "clientRef": "00000000001120251231",
+          "heatingShares": 100.0,
+          "heatingSharesUnit": "010",
+          "hotWaterShares": 100.0,
+          "hotWaterSharesUnit": "010",
+          "occupancyPeriod": "2025-01-01/2025-12-31",
+          "providerRef": "1280000020001",
+          "riskFlag": 0,
+          "userCity": "Heidelberg",
+          "userName1": "Familie Krause",
+          "userPostalCode": "69115",
+          "userStreet": "Ölweg 3",
+          "vacancyFlag": 0,
+          "vatFlag": 0
+        }
+      },
+      {
+        "fields": {
+          "addressFlag": 1,
+          "allocation1Key": "035",
+          "allocation1Shares": 1.0,
+          "changeFeeFlag": 0,
+          "clientRef": "00000000001220251231",
+          "heatingShares": 50.0,
+          "heatingSharesUnit": "010",
+          "hotWaterShares": 50.0,
+          "hotWaterSharesUnit": "010",
+          "occupancyPeriod": "2025-01-01/2025-12-31",
+          "providerRef": "1280000020002",
+          "riskFlag": 0,
+          "userCity": "Heidelberg",
+          "userName1": "Ayse Demir",
+          "userPostalCode": "69115",
+          "userStreet": "Ölweg 3",
+          "vacancyFlag": 0,
+          "vatFlag": 0
+        }
+      }
+    ]
+  },
+  "standard_version": "03.10"
+}

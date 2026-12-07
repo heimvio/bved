@@ -1,0 +1,34 @@
+{
+  "billingunitMscnumber": "128000003",
+  "billingunitPmnumber": "Real - Wärmepum",
+  "customerMscnumber": "12803",
+  "description": "Real - Wärmepumpe",
+  "residentialunits": [
+    {
+      "residentialunitMscnumber": "0001",
+      "address": {
+        "street": "Wärmepumpenweg 5",
+        "postalcode": "69115",
+        "city": "Heidelberg"
+      },
+      "totalfloorspace": 100,
+      "currentbillingrecipient": {
+        "partnerPmnumber": "00000000001120251231",
+        "name": "Familie Ostermann"
+      }
+    },
+    {
+      "residentialunitMscnumber": "0002",
+      "address": {
+        "street": "Wärmepumpenweg 5",
+        "postalcode": "69115",
+        "city": "Heidelberg"
+      },
+      "totalfloorspace": 50,
+      "currentbillingrecipient": {
+        "partnerPmnumber": "00000000001220251231",
+        "name": "Tim Reuter"
+      }
+    }
+  ]
+}

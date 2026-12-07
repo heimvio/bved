@@ -1,0 +1,208 @@
+{
+  "billingunitMscnumber": "100000010",
+  "billingdate": "2026-01-15",
+  "billingperiod": {
+    "from": "2025-01-01",
+    "to": "2025-12-31",
+    "updated": "2026-01-15T10:30:00Z"
+  },
+  "individualbillingresults": [
+    {
+      "residentialunitMscnumber": "0001",
+      "billingrecipient": {
+        "partnerPmnumber": "00000000001120251231",
+        "name": "Familie Brenner"
+      },
+      "usageperiod": {
+        "from": "2025-01-01",
+        "to": "2025-12-31"
+      },
+      "billingbalances": [
+        {
+          "costblock": "HOT_WATER",
+          "totalcosts": {
+            "amounts": {
+              "grossamount": 450.47,
+              "netamount": 384.19
+            }
+          },
+          "balances": {
+            "amounts": {
+              "grossamount": 450.47,
+              "netamount": 384.19
+            }
+          }
+        },
+        {
+          "costblock": "HEATING",
+          "totalcosts": {
+            "amounts": {
+              "grossamount": 1717.48,
+              "netamount": 1443.26
+            }
+          },
+          "balances": {
+            "amounts": {
+              "grossamount": 1717.48,
+              "netamount": 1443.26
+            }
+          }
+        },
+        {
+          "costblock": "COLD_WATER",
+          "totalcosts": {
+            "amounts": {
+              "grossamount": 200,
+              "netamount": 186.92
+            }
+          },
+          "balances": {
+            "amounts": {
+              "grossamount": 200,
+              "netamount": 186.92
+            }
+          }
+        }
+      ],
+      "consumptions": [
+        {
+          "service": "HOT_WATER",
+          "amount": 30,
+          "unitofmeasure": "M3",
+          "readingtype": "READING"
+        },
+        {
+          "service": "HEATING",
+          "amount": 18000,
+          "unitofmeasure": "KWH",
+          "readingtype": "READING"
+        },
+        {
+          "service": "COLD_WATER",
+          "amount": 100,
+          "unitofmeasure": "M3",
+          "readingtype": "READING"
+        }
+      ],
+      "co2costs": {
+        "allocatedcosts": {
+          "amounts": {
+            "grossamount": 82.35
+          }
+        },
+        "unallocatedcosts": {
+          "amounts": {
+            "grossamount": 9.15
+          }
+        }
+      },
+      "billingdocuments": [
+        {
+          "number": 1,
+          "doctype": "HKA-E",
+          "filename": "HKA_100000010_0001_20251231.pdf",
+          "id": "HKA_100000010_0001_20251231.pdf"
+        }
+      ]
+    },
+    {
+      "residentialunitMscnumber": "0002",
+      "billingrecipient": {
+        "partnerPmnumber": "00000000001220251231",
+        "name": "Jana Kessler"
+      },
+      "usageperiod": {
+        "from": "2025-01-01",
+        "to": "2025-12-31"
+      },
+      "billingbalances": [
+        {
+          "costblock": "HOT_WATER",
+          "totalcosts": {
+            "amounts": {
+              "grossamount": 168.11,
+              "netamount": 143.15
+            }
+          },
+          "balances": {
+            "amounts": {
+              "grossamount": 168.11,
+              "netamount": 143.15
+            }
+          }
+        },
+        {
+          "costblock": "HEATING",
+          "totalcosts": {
+            "amounts": {
+              "grossamount": 1029.7,
+              "netamount": 865.29
+            }
+          },
+          "balances": {
+            "amounts": {
+              "grossamount": 1029.7,
+              "netamount": 865.29
+            }
+          }
+        },
+        {
+          "costblock": "COLD_WATER",
+          "totalcosts": {
+            "amounts": {
+              "grossamount": 80,
+              "netamount": 74.77
+            }
+          },
+          "balances": {
+            "amounts": {
+              "grossamount": 80,
+              "netamount": 74.77
+            }
+          }
+        }
+      ],
+      "consumptions": [
+        {
+          "service": "HOT_WATER",
+          "amount": 10,
+          "unitofmeasure": "M3",
+          "readingtype": "READING"
+        },
+        {
+          "service": "HEATING",
+          "amount": 12000,
+          "unitofmeasure": "KWH",
+          "readingtype": "READING"
+        },
+        {
+          "service": "COLD_WATER",
+          "amount": 40,
+          "unitofmeasure": "M3",
+          "readingtype": "READING"
+        }
+      ],
+      "co2costs": {
+        "allocatedcosts": {
+          "amounts": {
+            "grossamount": 45.81
+          }
+        },
+        "unallocatedcosts": {
+          "amounts": {
+            "grossamount": 5.09
+          }
+        }
+      },
+      "billingdocuments": [
+        {
+          "number": 1,
+          "doctype": "HKA-E",
+          "filename": "HKA_100000010_0002_20251231.pdf",
+          "id": "HKA_100000010_0002_20251231.pdf"
+        }
+      ]
+    }
+  ],
+  "totalbillingresult": {}
+}

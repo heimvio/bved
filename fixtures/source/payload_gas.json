@@ -1,0 +1,366 @@
+{
+  "customer_no": "0001280001",
+  "documents": [
+    {
+      "billing_seq": null,
+      "client_ref": "00000000001120251231",
+      "doc_kind": "HKA",
+      "document_id": null,
+      "image_path": "HKA_100000001_0001_20251231.pdf",
+      "page": 0,
+      "period_end": "2025-12-31",
+      "property_no": "100000001",
+      "provider_ref": "1000000010001",
+      "provider_ref_ext": "100000001000000011",
+      "source": {
+        "file": "DTE898",
+        "line": 101
+      },
+      "unit_no": 1,
+      "user_seq": 1
+    },
+    {
+      "billing_seq": null,
+      "client_ref": "00000000001220251231",
+      "doc_kind": "HKA",
+      "document_id": null,
+      "image_path": "HKA_100000001_0002_20251231.pdf",
+      "page": 0,
+      "period_end": "2025-12-31",
+      "property_no": "100000001",
+      "provider_ref": "1000000010002",
+      "provider_ref_ext": "100000001000000021",
+      "source": {
+        "file": "DTE898",
+        "line": 201
+      },
+      "unit_no": 2,
+      "user_seq": 1
+    }
+  ],
+  "files": [],
+  "findings": [],
+  "lines": [
+    {
+      "client_ref": "00000000001120251231",
+      "co2_allocated_gross": null,
+      "co2_allocated_net": null,
+      "co2_tenant_gross": null,
+      "co2_tenant_net": null,
+      "co2_unallocated_gross": null,
+      "co2_unallocated_net": null,
+      "consumption": 30.0,
+      "consumption_unit_key": "003",
+      "cost_key": "232",
+      "estimate_flag": null,
+      "gross": 60.0,
+      "name_info": "Familie Wagner",
+      "net": 56.07,
+      "period_end": "2025-12-31",
+      "property_no": "100000001",
+      "provider_ref": "1000000010001",
+      "source": {
+        "file": "DTD",
+        "line": 101
+      },
+      "unit_no": 1,
+      "version": "03.10"
+    },
+    {
+      "client_ref": "00000000001120251231",
+      "co2_allocated_gross": 88.33,
+      "co2_allocated_net": null,
+      "co2_tenant_gross": null,
+      "co2_tenant_net": null,
+      "co2_unallocated_gross": 88.33,
+      "co2_unallocated_net": null,
+      "consumption": 18000.0,
+      "consumption_unit_key": "005",
+      "cost_key": "234",
+      "estimate_flag": null,
+      "gross": 1518.71,
+      "name_info": "Familie Wagner",
+      "net": 1276.22,
+      "period_end": "2025-12-31",
+      "property_no": "100000001",
+      "provider_ref": "1000000010001",
+      "source": {
+        "file": "DTD",
+        "line": 102
+      },
+      "unit_no": 1,
+      "version": "03.10"
+    },
+    {
+      "client_ref": "00000000001120251231",
+      "co2_allocated_gross": 25.82,
+      "co2_allocated_net": null,
+      "co2_tenant_gross": null,
+      "co2_tenant_net": null,
+      "co2_unallocated_gross": 25.82,
+      "co2_unallocated_net": null,
+      "consumption": 30.0,
+      "consumption_unit_key": "003",
+      "cost_key": "235",
+      "estimate_flag": null,
+      "gross": 443.98,
+      "name_info": "Familie Wagner",
+      "net": 373.09,
+      "period_end": "2025-12-31",
+      "property_no": "100000001",
+      "provider_ref": "1000000010001",
+      "source": {
+        "file": "DTD",
+        "line": 103
+      },
+      "unit_no": 1,
+      "version": "03.10"
+    },
+    {
+      "client_ref": "00000000001120251231",
+      "co2_allocated_gross": null,
+      "co2_allocated_net": null,
+      "co2_tenant_gross": null,
+      "co2_tenant_net": null,
+      "co2_unallocated_gross": null,
+      "co2_unallocated_net": null,
+      "consumption": 100.0,
+      "consumption_unit_key": "003",
+      "cost_key": "240",
+      "estimate_flag": null,
+      "gross": 200.0,
+      "name_info": "Familie Wagner",
+      "net": 186.92,
+      "period_end": "2025-12-31",
+      "property_no": "100000001",
+      "provider_ref": "1000000010001",
+      "source": {
+        "file": "DTD",
+        "line": 104
+      },
+      "unit_no": 1,
+      "version": "03.10"
+    },
+    {
+      "client_ref": "00000000001220251231",
+      "co2_allocated_gross": null,
+      "co2_allocated_net": null,
+      "co2_tenant_gross": null,
+      "co2_tenant_net": null,
+      "co2_unallocated_gross": null,
+      "co2_unallocated_net": null,
+      "consumption": 10.0,
+      "consumption_unit_key": "003",
+      "cost_key": "232",
+      "estimate_flag": null,
+      "gross": 20.0,
+      "name_info": "Lena Hoffmann",
+      "net": 18.69,
+      "period_end": "2025-12-31",
+      "property_no": "100000001",
+      "provider_ref": "1000000010002",
+      "source": {
+        "file": "DTD",
+        "line": 201
+      },
+      "unit_no": 2,
+      "version": "03.10"
+    },
+    {
+      "client_ref": "00000000001220251231",
+      "co2_allocated_gross": 54.14,
+      "co2_allocated_net": null,
+      "co2_tenant_gross": null,
+      "co2_tenant_net": null,
+      "co2_unallocated_gross": 54.14,
+      "co2_unallocated_net": null,
+      "consumption": 12000.0,
+      "consumption_unit_key": "005",
+      "cost_key": "234",
+      "estimate_flag": null,
+      "gross": 930.82,
+      "name_info": "Lena Hoffmann",
+      "net": 782.2,
+      "period_end": "2025-12-31",
+      "property_no": "100000001",
+      "provider_ref": "1000000010002",
+      "source": {
+        "file": "DTD",
+        "line": 202
+      },
+      "unit_no": 2,
+      "version": "03.10"
+    },
+    {
+      "client_ref": "00000000001220251231",
+      "co2_allocated_gross": 9.79,
+      "co2_allocated_net": null,
+      "co2_tenant_gross": null,
+      "co2_tenant_net": null,
+      "co2_unallocated_gross": 9.79,
+      "co2_unallocated_net": null,
+      "consumption": 10.0,
+      "consumption_unit_key": "003",
+      "cost_key": "235",
+      "estimate_flag": null,
+      "gross": 168.41,
+      "name_info": "Lena Hoffmann",
+      "net": 141.52,
+      "period_end": "2025-12-31",
+      "property_no": "100000001",
+      "provider_ref": "1000000010002",
+      "source": {
+        "file": "DTD",
+        "line": 203
+      },
+      "unit_no": 2,
+      "version": "03.10"
+    },
+    {
+      "client_ref": "00000000001220251231",
+      "co2_allocated_gross": null,
+      "co2_allocated_net": null,
+      "co2_tenant_gross": null,
+      "co2_tenant_net": null,
+      "co2_unallocated_gross": null,
+      "co2_unallocated_net": null,
+      "consumption": 40.0,
+      "consumption_unit_key": "003",
+      "cost_key": "240",
+      "estimate_flag": null,
+      "gross": 80.0,
+      "name_info": "Lena Hoffmann",
+      "net": 74.77,
+      "period_end": "2025-12-31",
+      "property_no": "100000001",
+      "provider_ref": "1000000010002",
+      "source": {
+        "file": "DTD",
+        "line": 204
+      },
+      "unit_no": 2,
+      "version": "03.10"
+    }
+  ],
+  "period_end": null,
+  "period_start": null,
+  "provider_key": null,
+  "s35a": [
+    {
+      "billing_seq": null,
+      "client_ref": "00000000001120251231",
+      "cost_key": "228",
+      "cost_label": "Heizungswartung Gastherme",
+      "invoice_gross": 150.0,
+      "labor_amount": 90.0,
+      "period_end": "2025-12-31",
+      "property_no": "100000001",
+      "provider_ref": "1000000010001",
+      "provider_ref_ext": "100000001000000011",
+      "source": {
+        "file": "DTE835",
+        "line": 101
+      },
+      "tax_service_key": "13",
+      "unit_no": 1,
+      "user_labor_share": 57.69,
+      "user_pct": 64.1,
+      "user_seq": 1,
+      "user_share": 96.15
+    },
+    {
+      "billing_seq": null,
+      "client_ref": "00000000001120251231",
+      "cost_key": "228",
+      "cost_label": "Schornsteinfeger 2025 (Ke",
+      "invoice_gross": 90.0,
+      "labor_amount": 90.0,
+      "period_end": "2025-12-31",
+      "property_no": "100000001",
+      "provider_ref": "1000000010001",
+      "provider_ref_ext": "100000001000000011",
+      "source": {
+        "file": "DTE835",
+        "line": 102
+      },
+      "tax_service_key": "13",
+      "unit_no": 1,
+      "user_labor_share": 57.69,
+      "user_pct": 64.1,
+      "user_seq": 1,
+      "user_share": 57.69
+    },
+    {
+      "billing_seq": null,
+      "client_ref": "00000000001220251231",
+      "cost_key": "228",
+      "cost_label": "Heizungswartung Gastherme",
+      "invoice_gross": 150.0,
+      "labor_amount": 90.0,
+      "period_end": "2025-12-31",
+      "property_no": "100000001",
+      "provider_ref": "1000000010002",
+      "provider_ref_ext": "100000001000000021",
+      "source": {
+        "file": "DTE835",
+        "line": 201
+      },
+      "tax_service_key": "13",
+      "unit_no": 2,
+      "user_labor_share": 32.31,
+      "user_pct": 35.9,
+      "user_seq": 1,
+      "user_share": 53.85
+    },
+    {
+      "billing_seq": null,
+      "client_ref": "00000000001220251231",
+      "cost_key": "228",
+      "cost_label": "Schornsteinfeger 2025 (Ke",
+      "invoice_gross": 90.0,
+      "labor_amount": 90.0,
+      "period_end": "2025-12-31",
+      "property_no": "100000001",
+      "provider_ref": "1000000010002",
+      "provider_ref_ext": "100000001000000021",
+      "source": {
+        "file": "DTE835",
+        "line": 202
+      },
+      "tax_service_key": "13",
+      "unit_no": 2,
+      "user_labor_share": 32.31,
+      "user_pct": 35.9,
+      "user_seq": 1,
+      "user_share": 32.31
+    }
+  ],
+  "standard_version": "03.10",
+  "unit_refs": [
+    {
+      "client_ref": "00000000001120251231",
+      "customer_no": "0001280001",
+      "property_no": "100000001",
+      "provider_key": null,
+      "provider_ref": "1000000010001",
+      "source": {
+        "file": "DTA",
+        "line": 1
+      },
+      "unit_no": 1
+    },
+    {
+      "client_ref": "00000000001220251231",
+      "customer_no": "0001280001",
+      "property_no": "100000001",
+      "provider_key": null,
+      "provider_ref": "1000000010002",
+      "source": {
+        "file": "DTA",
+        "line": 2
+      },
+      "unit_no": 2
+    }
+  ],
+  "version": 1
+}

@@ -1,0 +1,54 @@
+[
+  {
+    "residentialUnit": "0001",
+    "body": {
+      "billingunitMscnumber": "128000003",
+      "billingunitPmnumber": "Real - Wärmepum",
+      "residentialunitMscnumber": "0001",
+      "partners": [
+        {
+          "partnerPmnumber": "00000000001120251231",
+          "name": "Familie Ostermann",
+          "commercial": "UNKNOWN"
+        }
+      ],
+      "billingcontracts": [
+        {
+          "validfrom": "2025-01-01",
+          "vacancy": false,
+          "billingrecipient": {
+            "owner": false,
+            "partnerPmnumber": "00000000001120251231"
+          }
+        }
+      ],
+      "terminateallbillingcontracts": false
+    }
+  },
+  {
+    "residentialUnit": "0002",
+    "body": {
+      "billingunitMscnumber": "128000003",
+      "billingunitPmnumber": "Real - Wärmepum",
+      "residentialunitMscnumber": "0002",
+      "partners": [
+        {
+          "partnerPmnumber": "00000000001220251231",
+          "name": "Tim Reuter",
+          "commercial": "UNKNOWN"
+        }
+      ],
+      "billingcontracts": [
+        {
+          "validfrom": "2025-01-01",
+          "vacancy": false,
+          "billingrecipient": {
+            "owner": false,
+            "partnerPmnumber": "00000000001220251231"
+          }
+        }
+      ],
+      "terminateallbillingcontracts": false
+    }
+  }
+]

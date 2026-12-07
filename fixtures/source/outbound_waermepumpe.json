@@ -1,0 +1,178 @@
+{
+  "currency": "EUR",
+  "customer_no": "1280003",
+  "period_end": "2025-12-31",
+  "period_start": "2025-01-01",
+  "property_no": 100000007,
+  "provider_key": null,
+  "users": [
+    {
+      "bved_unit_no": 1,
+      "documents": [
+        {
+          "document_id": null,
+          "file_name": "HKA_100000007_0001_20251231.pdf",
+          "kind": "HKA",
+          "page": 0
+        }
+      ],
+      "external_ref": "00000000001120251231",
+      "lines": [
+        {
+          "co2_allocated_gross": null,
+          "co2_allocated_net": null,
+          "co2_not_allocated_gross": null,
+          "co2_not_allocated_net": null,
+          "co2_tenant_gross": null,
+          "co2_tenant_net": null,
+          "consumption": 30.0,
+          "consumption_unit_key": "003",
+          "cost_key": "232",
+          "estimate_flag": null,
+          "gross": 60.0,
+          "net": 56.07
+        },
+        {
+          "co2_allocated_gross": null,
+          "co2_allocated_net": null,
+          "co2_not_allocated_gross": null,
+          "co2_not_allocated_net": null,
+          "co2_tenant_gross": null,
+          "co2_tenant_net": null,
+          "consumption": 18000.0,
+          "consumption_unit_key": "005",
+          "cost_key": "234",
+          "estimate_flag": null,
+          "gross": 1527.68,
+          "net": 1283.76
+        },
+        {
+          "co2_allocated_gross": null,
+          "co2_allocated_net": null,
+          "co2_not_allocated_gross": null,
+          "co2_not_allocated_net": null,
+          "co2_tenant_gross": null,
+          "co2_tenant_net": null,
+          "consumption": 30.0,
+          "consumption_unit_key": "003",
+          "cost_key": "235",
+          "estimate_flag": null,
+          "gross": 446.6,
+          "net": 375.29
+        },
+        {
+          "co2_allocated_gross": null,
+          "co2_allocated_net": null,
+          "co2_not_allocated_gross": null,
+          "co2_not_allocated_net": null,
+          "co2_tenant_gross": null,
+          "co2_tenant_net": null,
+          "consumption": 100.0,
+          "consumption_unit_key": "003",
+          "cost_key": "240",
+          "estimate_flag": null,
+          "gross": 200.0,
+          "net": 186.92
+        }
+      ],
+      "name": "Familie Ostermann",
+      "period_end": "2025-12-31",
+      "s35a": [
+        {
+          "cost_key": "228",
+          "cost_label": "Wartung Wärmepumpe 2025",
+          "invoice_gross": 280.0,
+          "labor_amount": 196.0,
+          "tax_service_key": "13",
+          "user_labor_share": 125.64,
+          "user_pct": 64.1,
+          "user_share": 179.48
+        }
+      ]
+    },
+    {
+      "bved_unit_no": 2,
+      "documents": [
+        {
+          "document_id": null,
+          "file_name": "HKA_100000007_0002_20251231.pdf",
+          "kind": "HKA",
+          "page": 0
+        }
+      ],
+      "external_ref": "00000000001220251231",
+      "lines": [
+        {
+          "co2_allocated_gross": null,
+          "co2_allocated_net": null,
+          "co2_not_allocated_gross": null,
+          "co2_not_allocated_net": null,
+          "co2_tenant_gross": null,
+          "co2_tenant_net": null,
+          "consumption": 10.0,
+          "consumption_unit_key": "003",
+          "cost_key": "232",
+          "estimate_flag": null,
+          "gross": 20.0,
+          "net": 18.69
+        },
+        {
+          "co2_allocated_gross": null,
+          "co2_allocated_net": null,
+          "co2_not_allocated_gross": null,
+          "co2_not_allocated_net": null,
+          "co2_tenant_gross": null,
+          "co2_tenant_net": null,
+          "consumption": 12000.0,
+          "consumption_unit_key": "005",
+          "cost_key": "234",
+          "estimate_flag": null,
+          "gross": 936.32,
+          "net": 786.82
+        },
+        {
+          "co2_allocated_gross": null,
+          "co2_allocated_net": null,
+          "co2_not_allocated_gross": null,
+          "co2_not_allocated_net": null,
+          "co2_tenant_gross": null,
+          "co2_tenant_net": null,
+          "consumption": 10.0,
+          "consumption_unit_key": "003",
+          "cost_key": "235",
+          "estimate_flag": null,
+          "gross": 169.4,
+          "net": 142.35
+        },
+        {
+          "co2_allocated_gross": null,
+          "co2_allocated_net": null,
+          "co2_not_allocated_gross": null,
+          "co2_not_allocated_net": null,
+          "co2_tenant_gross": null,
+          "co2_tenant_net": null,
+          "consumption": 40.0,
+          "consumption_unit_key": "003",
+          "cost_key": "240",
+          "estimate_flag": null,
+          "gross": 80.0,
+          "net": 74.77
+        }
+      ],
+      "name": "Tim Reuter",
+      "period_end": "2025-12-31",
+      "s35a": [
+        {
+          "cost_key": "228",
+          "cost_label": "Wartung Wärmepumpe 2025",
+          "invoice_gross": 280.0,
+          "labor_amount": 196.0,
+          "tax_service_key": "13",
+          "user_labor_share": 70.36,
+          "user_pct": 35.9,
+          "user_share": 100.52
+        }
+      ]
+    }
+  ]
+}

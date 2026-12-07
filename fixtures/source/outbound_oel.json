@@ -1,0 +1,156 @@
+{
+  "currency": "EUR",
+  "customer_no": "1280002",
+  "period_end": "2025-12-31",
+  "period_start": "2025-01-01",
+  "property_no": 100000004,
+  "provider_key": null,
+  "users": [
+    {
+      "bved_unit_no": 1,
+      "documents": [
+        {
+          "document_id": null,
+          "file_name": "HKA_100000004_0001_20251231.pdf",
+          "kind": "HKA",
+          "page": 0
+        }
+      ],
+      "external_ref": "00000000001120251231",
+      "lines": [
+        {
+          "co2_allocated_gross": null,
+          "co2_allocated_net": null,
+          "co2_not_allocated_gross": null,
+          "co2_not_allocated_net": null,
+          "co2_tenant_gross": null,
+          "co2_tenant_net": null,
+          "consumption": 30.0,
+          "consumption_unit_key": "003",
+          "cost_key": "232",
+          "estimate_flag": null,
+          "gross": 60.0,
+          "net": 56.07
+        },
+        {
+          "co2_allocated_gross": 12.95,
+          "co2_allocated_net": null,
+          "co2_not_allocated_gross": 246.11,
+          "co2_not_allocated_net": null,
+          "co2_tenant_gross": null,
+          "co2_tenant_net": null,
+          "consumption": 18000.0,
+          "consumption_unit_key": "005",
+          "cost_key": "234",
+          "estimate_flag": null,
+          "gross": 1266.7,
+          "net": 1064.45
+        },
+        {
+          "co2_allocated_gross": 3.79,
+          "co2_allocated_net": null,
+          "co2_not_allocated_gross": 71.95,
+          "co2_not_allocated_net": null,
+          "co2_tenant_gross": null,
+          "co2_tenant_net": null,
+          "consumption": 30.0,
+          "consumption_unit_key": "003",
+          "cost_key": "235",
+          "estimate_flag": null,
+          "gross": 370.3,
+          "net": 311.18
+        },
+        {
+          "co2_allocated_gross": null,
+          "co2_allocated_net": null,
+          "co2_not_allocated_gross": null,
+          "co2_not_allocated_net": null,
+          "co2_tenant_gross": null,
+          "co2_tenant_net": null,
+          "consumption": 100.0,
+          "consumption_unit_key": "003",
+          "cost_key": "240",
+          "estimate_flag": null,
+          "gross": 200.0,
+          "net": 186.92
+        }
+      ],
+      "name": "Familie Krause",
+      "period_end": "2025-12-31",
+      "s35a": []
+    },
+    {
+      "bved_unit_no": 2,
+      "documents": [
+        {
+          "document_id": null,
+          "file_name": "HKA_100000004_0002_20251231.pdf",
+          "kind": "HKA",
+          "page": 0
+        }
+      ],
+      "external_ref": "00000000001220251231",
+      "lines": [
+        {
+          "co2_allocated_gross": null,
+          "co2_allocated_net": null,
+          "co2_not_allocated_gross": null,
+          "co2_not_allocated_net": null,
+          "co2_tenant_gross": null,
+          "co2_tenant_net": null,
+          "consumption": 10.0,
+          "consumption_unit_key": "003",
+          "cost_key": "232",
+          "estimate_flag": null,
+          "gross": 20.0,
+          "net": 18.69
+        },
+        {
+          "co2_allocated_gross": 7.94,
+          "co2_allocated_net": null,
+          "co2_not_allocated_gross": 150.83,
+          "co2_not_allocated_net": null,
+          "co2_tenant_gross": null,
+          "co2_tenant_net": null,
+          "consumption": 12000.0,
+          "consumption_unit_key": "005",
+          "cost_key": "234",
+          "estimate_flag": null,
+          "gross": 776.36,
+          "net": 652.41
+        },
+        {
+          "co2_allocated_gross": 1.44,
+          "co2_allocated_net": null,
+          "co2_not_allocated_gross": 27.29,
+          "co2_not_allocated_net": null,
+          "co2_tenant_gross": null,
+          "co2_tenant_net": null,
+          "consumption": 10.0,
+          "consumption_unit_key": "003",
+          "cost_key": "235",
+          "estimate_flag": null,
+          "gross": 140.46,
+          "net": 118.03
+        },
+        {
+          "co2_allocated_gross": null,
+          "co2_allocated_net": null,
+          "co2_not_allocated_gross": null,
+          "co2_not_allocated_net": null,
+          "co2_tenant_gross": null,
+          "co2_tenant_net": null,
+          "consumption": 40.0,
+          "consumption_unit_key": "003",
+          "cost_key": "240",
+          "estimate_flag": null,
+          "gross": 80.0,
+          "net": 74.77
+        }
+      ],
+      "name": "Ayse Demir",
+      "period_end": "2025-12-31",
+      "s35a": []
+    }
+  ]
+}

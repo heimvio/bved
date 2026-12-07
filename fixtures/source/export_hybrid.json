@@ -1,0 +1,143 @@
+{
+  "currency": "EUR",
+  "customer_no": "12804",
+  "findings": [],
+  "period_end": "2025-12-31",
+  "period_start": "2025-01-01",
+  "property_id": "5eed0005-0000-0000-0000-000000000010",
+  "property_name": "Real - Hybrid",
+  "property_ref": "128000004",
+  "provider_key": "33",
+  "provider_name": "Messdienst M128",
+  "records": {
+    "B": [
+      {
+        "fields": {
+          "billingPeriod": "2025-01-01/2025-12-31",
+          "fuelKey": "194",
+          "fuelSeq": 1,
+          "hotWaterPct": 10.0,
+          "hotWaterTemp": 60.0,
+          "hotWaterVolume": 40.0,
+          "meterConsumption": 12000.0,
+          "meterEnd": 12000.0,
+          "meterNo": "RH-GAS-WMZ",
+          "meterStart": 0.0,
+          "meterType": "402",
+          "meterUnit": "005"
+        }
+      },
+      {
+        "fields": {
+          "billingPeriod": "2025-01-01/2025-12-31",
+          "calorificValue": 4.0,
+          "fuelKey": "206",
+          "fuelSeq": 2,
+          "hotWaterPct": 20.0,
+          "hotWaterTemp": 60.0,
+          "hotWaterVolume": 40.0,
+          "meterConsumption": 6000.0,
+          "meterEnd": 6000.0,
+          "meterNo": "RH-WP-STROM",
+          "meterStart": 0.0,
+          "meterType": "412",
+          "meterUnit": "005"
+        }
+      }
+    ],
+    "K": [
+      {
+        "fields": {
+          "co2CostGross": 142.47,
+          "co2CostNet": 119.72,
+          "co2Factor": 0.1814,
+          "co2Kg": 2176.8,
+          "costKey": "203",
+          "costScope": "E",
+          "emissionKind": "02",
+          "fuelSeq": 1,
+          "gross": 1200.0,
+          "invoiceDate": "2025-12-31",
+          "net": 1008.4,
+          "quantity": 12000.0,
+          "taxServiceKey": "00"
+        }
+      },
+      {
+        "fields": {
+          "costKey": "203",
+          "costScope": "E",
+          "fuelSeq": 2,
+          "gross": 2100.0,
+          "invoiceDate": "2025-12-31",
+          "net": 1764.71,
+          "quantity": 6000.0,
+          "taxServiceKey": "00"
+        }
+      }
+    ],
+    "L": [
+      {
+        "fields": {
+          "billingPeriod": "2025-01-01/2025-12-31",
+          "city": "Heidelberg",
+          "laborFlag": 0,
+          "objectNo": "Real - Hybrid",
+          "postalCode": "69115",
+          "riskFlag": 0,
+          "street": "Hybridweg 7",
+          "totalArea": 150.0,
+          "vatMode": 3,
+          "weg": 0
+        }
+      }
+    ],
+    "M": [
+      {
+        "fields": {
+          "addressFlag": 1,
+          "allocation1Key": "035",
+          "allocation1Shares": 2.0,
+          "changeFeeFlag": 0,
+          "clientRef": "00000000001120251231",
+          "heatingShares": 100.0,
+          "heatingSharesUnit": "010",
+          "hotWaterShares": 100.0,
+          "hotWaterSharesUnit": "010",
+          "occupancyPeriod": "2025-01-01/2025-12-31",
+          "providerRef": "1280000040001",
+          "riskFlag": 0,
+          "userCity": "Heidelberg",
+          "userName1": "Familie Brenner",
+          "userPostalCode": "69115",
+          "userStreet": "Hybridweg 7",
+          "vacancyFlag": 0,
+          "vatFlag": 0
+        }
+      },
+      {
+        "fields": {
+          "addressFlag": 1,
+          "allocation1Key": "035",
+          "allocation1Shares": 1.0,
+          "changeFeeFlag": 0,
+          "clientRef": "00000000001220251231",
+          "heatingShares": 50.0,
+          "heatingSharesUnit": "010",
+          "hotWaterShares": 50.0,
+          "hotWaterSharesUnit": "010",
+          "occupancyPeriod": "2025-01-01/2025-12-31",
+          "providerRef": "1280000040002",
+          "riskFlag": 0,
+          "userCity": "Heidelberg",
+          "userName1": "Jana Kessler",
+          "userPostalCode": "69115",
+          "userStreet": "Hybridweg 7",
+          "vacancyFlag": 0,
+          "vatFlag": 0
+        }
+      }
+    ]
+  },
+  "standard_version": "03.10"
+}

@@ -1,0 +1,34 @@
+{
+  "billingunitMscnumber": "128000004",
+  "billingunitPmnumber": "Real - Hybrid",
+  "customerMscnumber": "12804",
+  "description": "Real - Hybrid",
+  "residentialunits": [
+    {
+      "residentialunitMscnumber": "0001",
+      "address": {
+        "street": "Hybridweg 7",
+        "postalcode": "69115",
+        "city": "Heidelberg"
+      },
+      "totalfloorspace": 100,
+      "currentbillingrecipient": {
+        "partnerPmnumber": "00000000001120251231",
+        "name": "Familie Brenner"
+      }
+    },
+    {
+      "residentialunitMscnumber": "0002",
+      "address": {
+        "street": "Hybridweg 7",
+        "postalcode": "69115",
+        "city": "Heidelberg"
+      },
+      "totalfloorspace": 50,
+      "currentbillingrecipient": {
+        "partnerPmnumber": "00000000001220251231",
+        "name": "Jana Kessler"
+      }
+    }
+  ]
+}

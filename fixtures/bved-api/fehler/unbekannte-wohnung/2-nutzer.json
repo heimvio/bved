@@ -1,0 +1,28 @@
+[
+  {
+    "residentialUnit": "0099",
+    "body": {
+      "billingunitMscnumber": "128000001",
+      "billingunitPmnumber": "Real - Gas",
+      "residentialunitMscnumber": "0099",
+      "partners": [
+        {
+          "partnerPmnumber": "00000000001120251231",
+          "name": "Familie Wagner",
+          "commercial": "UNKNOWN"
+        }
+      ],
+      "billingcontracts": [
+        {
+          "validfrom": "2025-01-01",
+          "vacancy": false,
+          "billingrecipient": {
+            "owner": false,
+            "partnerPmnumber": "00000000001120251231"
+          }
+        }
+      ],
+      "terminateallbillingcontracts": false
+    }
+  }
+]

@@ -1,0 +1,141 @@
+{
+  "periodTo": "2025-12-31",
+  "body": {
+    "currency": "EUR",
+    "expectedvat": "GROSS",
+    "energysources": [
+      {
+        "begin": "2025-01-01",
+        "end": "2025-12-31",
+        "energysourcetype": "HEAVY_NATURAL_GAS",
+        "energysourceinvoices": [
+          {
+            "cost": {
+              "key": "6.0.1",
+              "text": "Brennstoffverbrauch"
+            },
+            "quantity": 30000,
+            "invoicedate": "2025-12-31",
+            "amounts": {
+              "grossamount": 3000,
+              "vatamount": 478.99,
+              "netamount": 2521.01,
+              "vatrate": 19
+            },
+            "unit": "KWH",
+            "co2emission": {
+              "factor": 0.1814,
+              "quantity": 5442,
+              "cost": {
+                "grossamount": 356.18,
+                "vatamount": 56.87,
+                "netamount": 299.31,
+                "vatrate": 19
+              }
+            }
+          }
+        ]
+      }
+    ],
+    "co2configuration": {
+      "condominium": false,
+      "totalfloorspace": 150
+    },
+    "heatingsysteminvoices": [
+      {
+        "cost": {
+          "key": "2.0.3",
+          "text": "Kaltwasser"
+        },
+        "invoicedate": "2025-10-15",
+        "amounts": {
+          "grossamount": 150,
+          "vatamount": 23.95,
+          "netamount": 126.05,
+          "vatrate": 19,
+          "text": "Heizungswartung Gastherme"
+        },
+        "wagecosts": {
+          "wagetype": "PAR35A_ABS3",
+          "amounts": {
+            "grossamount": 90
+          }
+        }
+      },
+      {
+        "cost": {
+          "key": "6.2.7",
+          "text": "Schornsteinfeger 2025 (Ke"
+        },
+        "invoicedate": "2025-11-20",
+        "amounts": {
+          "grossamount": 90,
+          "vatamount": 14.37,
+          "netamount": 75.63,
+          "vatrate": 19,
+          "text": "Schornsteinfeger 2025 (Ke"
+        },
+        "wagecosts": {
+          "wagetype": "PAR35A_ABS3",
+          "amounts": {
+            "grossamount": 90
+          }
+        }
+      }
+    ],
+    "billingrecipients": [
+      {
+        "residentialunitMscnumber": "0001",
+        "partnerPmnumber": "00000000001120251231",
+        "validfrom": "2025-01-01",
+        "validto": "2025-12-31",
+        "allocations": [
+          {
+            "key": "V02.01",
+            "value": 100,
+            "description": "m2 Wohnfläche"
+          },
+          {
+            "key": "V02.03",
+            "value": 100,
+            "description": "m2 Wohnfläche"
+          },
+          {
+            "key": "V03.06",
+            "value": 2,
+            "description": "Personen"
+          }
+        ],
+        "riskallocation": false,
+        "vatdisplay": "NO_VAT_DISPLAY",
+        "allocatebillingrecipientchangefee": false
+      },
+      {
+        "residentialunitMscnumber": "0002",
+        "partnerPmnumber": "00000000001220251231",
+        "validfrom": "2025-01-01",
+        "validto": "2025-12-31",
+        "allocations": [
+          {
+            "key": "V02.01",
+            "value": 50,
+            "description": "m2 Wohnfläche"
+          },
+          {
+            "key": "V02.03",
+            "value": 50,
+            "description": "m2 Wohnfläche"
+          },
+          {
+            "key": "V03.06",
+            "value": 1,
+            "description": "Personen"
+          }
+        ],
+        "riskallocation": false,
+        "vatdisplay": "NO_VAT_DISPLAY",
+        "allocatebillingrecipientchangefee": false
+      }
+    ]
+  }
+}

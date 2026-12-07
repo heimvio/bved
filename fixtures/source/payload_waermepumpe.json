@@ -1,0 +1,322 @@
+{
+  "customer_no": "0001280003",
+  "documents": [
+    {
+      "billing_seq": null,
+      "client_ref": "00000000001120251231",
+      "doc_kind": "HKA",
+      "document_id": null,
+      "image_path": "HKA_100000007_0001_20251231.pdf",
+      "page": 0,
+      "period_end": "2025-12-31",
+      "property_no": "100000007",
+      "provider_ref": "1000000070001",
+      "provider_ref_ext": "100000007000000011",
+      "source": {
+        "file": "DTE898",
+        "line": 101
+      },
+      "unit_no": 1,
+      "user_seq": 1
+    },
+    {
+      "billing_seq": null,
+      "client_ref": "00000000001220251231",
+      "doc_kind": "HKA",
+      "document_id": null,
+      "image_path": "HKA_100000007_0002_20251231.pdf",
+      "page": 0,
+      "period_end": "2025-12-31",
+      "property_no": "100000007",
+      "provider_ref": "1000000070002",
+      "provider_ref_ext": "100000007000000021",
+      "source": {
+        "file": "DTE898",
+        "line": 201
+      },
+      "unit_no": 2,
+      "user_seq": 1
+    }
+  ],
+  "files": [],
+  "findings": [],
+  "lines": [
+    {
+      "client_ref": "00000000001120251231",
+      "co2_allocated_gross": null,
+      "co2_allocated_net": null,
+      "co2_tenant_gross": null,
+      "co2_tenant_net": null,
+      "co2_unallocated_gross": null,
+      "co2_unallocated_net": null,
+      "consumption": 30.0,
+      "consumption_unit_key": "003",
+      "cost_key": "232",
+      "estimate_flag": null,
+      "gross": 60.0,
+      "name_info": "Familie Ostermann",
+      "net": 56.07,
+      "period_end": "2025-12-31",
+      "property_no": "100000007",
+      "provider_ref": "1000000070001",
+      "source": {
+        "file": "DTD",
+        "line": 101
+      },
+      "unit_no": 1,
+      "version": "03.10"
+    },
+    {
+      "client_ref": "00000000001120251231",
+      "co2_allocated_gross": null,
+      "co2_allocated_net": null,
+      "co2_tenant_gross": null,
+      "co2_tenant_net": null,
+      "co2_unallocated_gross": null,
+      "co2_unallocated_net": null,
+      "consumption": 18000.0,
+      "consumption_unit_key": "005",
+      "cost_key": "234",
+      "estimate_flag": null,
+      "gross": 1527.68,
+      "name_info": "Familie Ostermann",
+      "net": 1283.76,
+      "period_end": "2025-12-31",
+      "property_no": "100000007",
+      "provider_ref": "1000000070001",
+      "source": {
+        "file": "DTD",
+        "line": 102
+      },
+      "unit_no": 1,
+      "version": "03.10"
+    },
+    {
+      "client_ref": "00000000001120251231",
+      "co2_allocated_gross": null,
+      "co2_allocated_net": null,
+      "co2_tenant_gross": null,
+      "co2_tenant_net": null,
+      "co2_unallocated_gross": null,
+      "co2_unallocated_net": null,
+      "consumption": 30.0,
+      "consumption_unit_key": "003",
+      "cost_key": "235",
+      "estimate_flag": null,
+      "gross": 446.6,
+      "name_info": "Familie Ostermann",
+      "net": 375.29,
+      "period_end": "2025-12-31",
+      "property_no": "100000007",
+      "provider_ref": "1000000070001",
+      "source": {
+        "file": "DTD",
+        "line": 103
+      },
+      "unit_no": 1,
+      "version": "03.10"
+    },
+    {
+      "client_ref": "00000000001120251231",
+      "co2_allocated_gross": null,
+      "co2_allocated_net": null,
+      "co2_tenant_gross": null,
+      "co2_tenant_net": null,
+      "co2_unallocated_gross": null,
+      "co2_unallocated_net": null,
+      "consumption": 100.0,
+      "consumption_unit_key": "003",
+      "cost_key": "240",
+      "estimate_flag": null,
+      "gross": 200.0,
+      "name_info": "Familie Ostermann",
+      "net": 186.92,
+      "period_end": "2025-12-31",
+      "property_no": "100000007",
+      "provider_ref": "1000000070001",
+      "source": {
+        "file": "DTD",
+        "line": 104
+      },
+      "unit_no": 1,
+      "version": "03.10"
+    },
+    {
+      "client_ref": "00000000001220251231",
+      "co2_allocated_gross": null,
+      "co2_allocated_net": null,
+      "co2_tenant_gross": null,
+      "co2_tenant_net": null,
+      "co2_unallocated_gross": null,
+      "co2_unallocated_net": null,
+      "consumption": 10.0,
+      "consumption_unit_key": "003",
+      "cost_key": "232",
+      "estimate_flag": null,
+      "gross": 20.0,
+      "name_info": "Tim Reuter",
+      "net": 18.69,
+      "period_end": "2025-12-31",
+      "property_no": "100000007",
+      "provider_ref": "1000000070002",
+      "source": {
+        "file": "DTD",
+        "line": 201
+      },
+      "unit_no": 2,
+      "version": "03.10"
+    },
+    {
+      "client_ref": "00000000001220251231",
+      "co2_allocated_gross": null,
+      "co2_allocated_net": null,
+      "co2_tenant_gross": null,
+      "co2_tenant_net": null,
+      "co2_unallocated_gross": null,
+      "co2_unallocated_net": null,
+      "consumption": 12000.0,
+      "consumption_unit_key": "005",
+      "cost_key": "234",
+      "estimate_flag": null,
+      "gross": 936.32,
+      "name_info": "Tim Reuter",
+      "net": 786.82,
+      "period_end": "2025-12-31",
+      "property_no": "100000007",
+      "provider_ref": "1000000070002",
+      "source": {
+        "file": "DTD",
+        "line": 202
+      },
+      "unit_no": 2,
+      "version": "03.10"
+    },
+    {
+      "client_ref": "00000000001220251231",
+      "co2_allocated_gross": null,
+      "co2_allocated_net": null,
+      "co2_tenant_gross": null,
+      "co2_tenant_net": null,
+      "co2_unallocated_gross": null,
+      "co2_unallocated_net": null,
+      "consumption": 10.0,
+      "consumption_unit_key": "003",
+      "cost_key": "235",
+      "estimate_flag": null,
+      "gross": 169.4,
+      "name_info": "Tim Reuter",
+      "net": 142.35,
+      "period_end": "2025-12-31",
+      "property_no": "100000007",
+      "provider_ref": "1000000070002",
+      "source": {
+        "file": "DTD",
+        "line": 203
+      },
+      "unit_no": 2,
+      "version": "03.10"
+    },
+    {
+      "client_ref": "00000000001220251231",
+      "co2_allocated_gross": null,
+      "co2_allocated_net": null,
+      "co2_tenant_gross": null,
+      "co2_tenant_net": null,
+      "co2_unallocated_gross": null,
+      "co2_unallocated_net": null,
+      "consumption": 40.0,
+      "consumption_unit_key": "003",
+      "cost_key": "240",
+      "estimate_flag": null,
+      "gross": 80.0,
+      "name_info": "Tim Reuter",
+      "net": 74.77,
+      "period_end": "2025-12-31",
+      "property_no": "100000007",
+      "provider_ref": "1000000070002",
+      "source": {
+        "file": "DTD",
+        "line": 204
+      },
+      "unit_no": 2,
+      "version": "03.10"
+    }
+  ],
+  "period_end": null,
+  "period_start": null,
+  "provider_key": null,
+  "s35a": [
+    {
+      "billing_seq": null,
+      "client_ref": "00000000001120251231",
+      "cost_key": "228",
+      "cost_label": "Wartung Wärmepumpe 2025",
+      "invoice_gross": 280.0,
+      "labor_amount": 196.0,
+      "period_end": "2025-12-31",
+      "property_no": "100000007",
+      "provider_ref": "1000000070001",
+      "provider_ref_ext": "100000007000000011",
+      "source": {
+        "file": "DTE835",
+        "line": 101
+      },
+      "tax_service_key": "13",
+      "unit_no": 1,
+      "user_labor_share": 125.64,
+      "user_pct": 64.1,
+      "user_seq": 1,
+      "user_share": 179.48
+    },
+    {
+      "billing_seq": null,
+      "client_ref": "00000000001220251231",
+      "cost_key": "228",
+      "cost_label": "Wartung Wärmepumpe 2025",
+      "invoice_gross": 280.0,
+      "labor_amount": 196.0,
+      "period_end": "2025-12-31",
+      "property_no": "100000007",
+      "provider_ref": "1000000070002",
+      "provider_ref_ext": "100000007000000021",
+      "source": {
+        "file": "DTE835",
+        "line": 201
+      },
+      "tax_service_key": "13",
+      "unit_no": 2,
+      "user_labor_share": 70.36,
+      "user_pct": 35.9,
+      "user_seq": 1,
+      "user_share": 100.52
+    }
+  ],
+  "standard_version": "03.10",
+  "unit_refs": [
+    {
+      "client_ref": "00000000001120251231",
+      "customer_no": "0001280003",
+      "property_no": "100000007",
+      "provider_key": null,
+      "provider_ref": "1000000070001",
+      "source": {
+        "file": "DTA",
+        "line": 1
+      },
+      "unit_no": 1
+    },
+    {
+      "client_ref": "00000000001220251231",
+      "customer_no": "0001280003",
+      "property_no": "100000007",
+      "provider_key": null,
+      "provider_ref": "1000000070002",
+      "source": {
+        "file": "DTA",
+        "line": 2
+      },
+      "unit_no": 2
+    }
+  ],
+  "version": 1
+}

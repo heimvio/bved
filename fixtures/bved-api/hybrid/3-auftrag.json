@@ -1,0 +1,122 @@
+{
+  "periodTo": "2025-12-31",
+  "body": {
+    "currency": "EUR",
+    "expectedvat": "GROSS",
+    "energysources": [
+      {
+        "begin": "2025-01-01",
+        "end": "2025-12-31",
+        "energysourcetype": "HEAVY_NATURAL_GAS",
+        "energysourceinvoices": [
+          {
+            "cost": {
+              "key": "6.0.1",
+              "text": "Brennstoffverbrauch"
+            },
+            "quantity": 12000,
+            "invoicedate": "2025-12-31",
+            "amounts": {
+              "grossamount": 1200,
+              "vatamount": 191.6,
+              "netamount": 1008.4,
+              "vatrate": 19
+            },
+            "unit": "KWH",
+            "co2emission": {
+              "factor": 0.1814,
+              "quantity": 2176.8,
+              "cost": {
+                "grossamount": 142.47,
+                "vatamount": 22.75,
+                "netamount": 119.72,
+                "vatrate": 19
+              }
+            }
+          }
+        ]
+      },
+      {
+        "begin": "2025-01-01",
+        "end": "2025-12-31",
+        "energysourcetype": "ELECTRICITY_FOR_HEAT_PUMP",
+        "performancefactor": 4,
+        "energysourceinvoices": [
+          {
+            "cost": {
+              "key": "6.0.1",
+              "text": "Brennstoffverbrauch"
+            },
+            "quantity": 6000,
+            "invoicedate": "2025-12-31",
+            "amounts": {
+              "grossamount": 2100,
+              "vatamount": 335.29,
+              "netamount": 1764.71,
+              "vatrate": 19
+            },
+            "unit": "KWH"
+          }
+        ]
+      }
+    ],
+    "co2configuration": {
+      "condominium": false,
+      "totalfloorspace": 150
+    },
+    "billingrecipients": [
+      {
+        "residentialunitMscnumber": "0001",
+        "partnerPmnumber": "00000000001120251231",
+        "validfrom": "2025-01-01",
+        "validto": "2025-12-31",
+        "allocations": [
+          {
+            "key": "V02.01",
+            "value": 100,
+            "description": "m2 Wohnfläche"
+          },
+          {
+            "key": "V02.03",
+            "value": 100,
+            "description": "m2 Wohnfläche"
+          },
+          {
+            "key": "V03.06",
+            "value": 2,
+            "description": "Personen"
+          }
+        ],
+        "riskallocation": false,
+        "vatdisplay": "NO_VAT_DISPLAY",
+        "allocatebillingrecipientchangefee": false
+      },
+      {
+        "residentialunitMscnumber": "0002",
+        "partnerPmnumber": "00000000001220251231",
+        "validfrom": "2025-01-01",
+        "validto": "2025-12-31",
+        "allocations": [
+          {
+            "key": "V02.01",
+            "value": 50,
+            "description": "m2 Wohnfläche"
+          },
+          {
+            "key": "V02.03",
+            "value": 50,
+            "description": "m2 Wohnfläche"
+          },
+          {
+            "key": "V03.06",
+            "value": 1,
+            "description": "Personen"
+          }
+        ],
+        "riskallocation": false,
+        "vatdisplay": "NO_VAT_DISPLAY",
+        "allocatebillingrecipientchangefee": false
+      }
+    ]
+  }
+}

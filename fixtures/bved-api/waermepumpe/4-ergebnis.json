@@ -1,0 +1,218 @@
+{
+  "billingunitMscnumber": "100000007",
+  "billingdate": "2026-01-15",
+  "billingperiod": {
+    "from": "2025-01-01",
+    "to": "2025-12-31",
+    "updated": "2026-01-15T10:30:00Z"
+  },
+  "individualbillingresults": [
+    {
+      "residentialunitMscnumber": "0001",
+      "billingrecipient": {
+        "partnerPmnumber": "00000000001120251231",
+        "name": "Familie Ostermann"
+      },
+      "usageperiod": {
+        "from": "2025-01-01",
+        "to": "2025-12-31"
+      },
+      "billingbalances": [
+        {
+          "costblock": "HOT_WATER",
+          "totalcosts": {
+            "amounts": {
+              "grossamount": 506.6,
+              "netamount": 431.36
+            }
+          },
+          "balances": {
+            "amounts": {
+              "grossamount": 506.6,
+              "netamount": 431.36
+            }
+          }
+        },
+        {
+          "costblock": "HEATING",
+          "totalcosts": {
+            "amounts": {
+              "grossamount": 1527.68,
+              "netamount": 1283.76
+            }
+          },
+          "balances": {
+            "amounts": {
+              "grossamount": 1527.68,
+              "netamount": 1283.76
+            }
+          }
+        },
+        {
+          "costblock": "COLD_WATER",
+          "totalcosts": {
+            "amounts": {
+              "grossamount": 200,
+              "netamount": 186.92
+            }
+          },
+          "balances": {
+            "amounts": {
+              "grossamount": 200,
+              "netamount": 186.92
+            }
+          }
+        }
+      ],
+      "consumptions": [
+        {
+          "service": "HOT_WATER",
+          "amount": 30,
+          "unitofmeasure": "M3",
+          "readingtype": "READING"
+        },
+        {
+          "service": "HEATING",
+          "amount": 18000,
+          "unitofmeasure": "KWH",
+          "readingtype": "READING"
+        },
+        {
+          "service": "COLD_WATER",
+          "amount": 100,
+          "unitofmeasure": "M3",
+          "readingtype": "READING"
+        }
+      ],
+      "wagecosts": [
+        {
+          "costkey": "6.2.7",
+          "costtext": "Wartung Wärmepumpe 2025",
+          "amounts": {
+            "grossamount": 280
+          },
+          "totalwageamount": {
+            "amount": 196,
+            "wagetype": "PAR35A_ABS3"
+          },
+          "individualwageamount": {
+            "amount": 125.64,
+            "wagetype": "PAR35A_ABS3"
+          }
+        }
+      ],
+      "billingdocuments": [
+        {
+          "number": 1,
+          "doctype": "HKA-E",
+          "filename": "HKA_100000007_0001_20251231.pdf",
+          "id": "HKA_100000007_0001_20251231.pdf"
+        }
+      ]
+    },
+    {
+      "residentialunitMscnumber": "0002",
+      "billingrecipient": {
+        "partnerPmnumber": "00000000001220251231",
+        "name": "Tim Reuter"
+      },
+      "usageperiod": {
+        "from": "2025-01-01",
+        "to": "2025-12-31"
+      },
+      "billingbalances": [
+        {
+          "costblock": "HOT_WATER",
+          "totalcosts": {
+            "amounts": {
+              "grossamount": 189.4,
+              "netamount": 161.04
+            }
+          },
+          "balances": {
+            "amounts": {
+              "grossamount": 189.4,
+              "netamount": 161.04
+            }
+          }
+        },
+        {
+          "costblock": "HEATING",
+          "totalcosts": {
+            "amounts": {
+              "grossamount": 936.32,
+              "netamount": 786.82
+            }
+          },
+          "balances": {
+            "amounts": {
+              "grossamount": 936.32,
+              "netamount": 786.82
+            }
+          }
+        },
+        {
+          "costblock": "COLD_WATER",
+          "totalcosts": {
+            "amounts": {
+              "grossamount": 80,
+              "netamount": 74.77
+            }
+          },
+          "balances": {
+            "amounts": {
+              "grossamount": 80,
+              "netamount": 74.77
+            }
+          }
+        }
+      ],
+      "consumptions": [
+        {
+          "service": "HOT_WATER",
+          "amount": 10,
+          "unitofmeasure": "M3",
+          "readingtype": "READING"
+        },
+        {
+          "service": "HEATING",
+          "amount": 12000,
+          "unitofmeasure": "KWH",
+          "readingtype": "READING"
+        },
+        {
+          "service": "COLD_WATER",
+          "amount": 40,
+          "unitofmeasure": "M3",
+          "readingtype": "READING"
+        }
+      ],
+      "wagecosts": [
+        {
+          "costkey": "6.2.7",
+          "costtext": "Wartung Wärmepumpe 2025",
+          "amounts": {
+            "grossamount": 280
+          },
+          "totalwageamount": {
+            "amount": 196,
+            "wagetype": "PAR35A_ABS3"
+          },
+          "individualwageamount": {
+            "amount": 70.36,
+            "wagetype": "PAR35A_ABS3"
+          }
+        }
+      ],
+      "billingdocuments": [
+        {
+          "number": 1,
+          "doctype": "HKA-E",
+          "filename": "HKA_100000007_0002_20251231.pdf",
+          "id": "HKA_100000007_0002_20251231.pdf"
+        }
+      ]
+    }
+  ],
+  "totalbillingresult": {}
+}

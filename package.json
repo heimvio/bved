@@ -1,7 +1,7 @@
 {
   "name": "@heimvio/bved",
-  "version": "0.1.0-dev.5",
-  "description": "Read and write the bved data exchange standard 3.10 (formerly ARGE HeiWaKo) for heating and water cost billing; import master data from CSV.",
+  "version": "3.10.0",
+  "description": "Read and write the bved data exchange standard 3.10 (formerly ARGE HeiWaKo), convert between its files and the bved REST APIs, validate API messages against the bved OpenAPI files, import master data from CSV.",
   "license": "MIT",
   "author": "heimvio",
   "repository": "github:heimvio/bved",
@@ -28,13 +28,21 @@
       "types": "./dist/index.d.ts",
       "import": "./dist/index.js"
     },
+    "./schema": {
+      "types": "./dist/schema/index.d.ts",
+      "import": "./dist/schema/index.js"
+    },
     "./tables/*.json": "./src/tables/*.json",
+    "./fixtures/*.json": "./fixtures/bved-api/*.json",
     "./package.json": "./package.json"
   },
   "files": [
     "dist",
+    "bin",
     "src/tables/*.json",
+    "fixtures/bved-api",
     "README.md",
+    "CHANGELOG.md",
     "LICENSE"
   ],
   "publishConfig": {
@@ -48,11 +56,18 @@
     "prepublishOnly": "npm run build && npm test"
   },
   "dependencies": {
-    "fflate": "^0.8.3"
+    "ajv": "^8.20.0",
+    "ajv-errors": "^3.0.0",
+    "ajv-formats": "^3.0.1",
+    "fflate": "^0.8.3",
+    "yaml": "^2.9.1"
   },
   "devDependencies": {
     "@types/node": "^22.20.5",
     "typescript": "~5.9.2",
     "vitest": "^4.0.18"
+  },
+  "bin": {
+    "bved-schema": "./bin/bved-schema.mjs"
   }
 }

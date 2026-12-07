@@ -1,0 +1,122 @@
+{
+  "currency": "EUR",
+  "customer_no": "12803",
+  "findings": [],
+  "period_end": "2025-12-31",
+  "period_start": "2025-01-01",
+  "property_id": "5eed0003-0000-0000-0000-000000000010",
+  "property_name": "Real - Wärmepumpe",
+  "property_ref": "128000003",
+  "provider_key": "33",
+  "provider_name": "Messdienst M128",
+  "records": {
+    "B": [
+      {
+        "fields": {
+          "billingPeriod": "2025-01-01/2025-12-31",
+          "fuelKey": "206",
+          "fuelSeq": 1,
+          "hotWaterPct": 20.0,
+          "hotWaterTemp": 60.0,
+          "hotWaterVolume": 40.0,
+          "meterConsumption": 8000.0,
+          "meterEnd": 8000.0,
+          "meterNo": "RW-WP-STROM",
+          "meterStart": 0.0,
+          "meterType": "412",
+          "meterUnit": "005"
+        }
+      }
+    ],
+    "K": [
+      {
+        "fields": {
+          "costKey": "203",
+          "costScope": "E",
+          "fuelSeq": 1,
+          "gross": 2800.0,
+          "invoiceDate": "2025-12-31",
+          "net": 2352.94,
+          "quantity": 8000.0,
+          "taxServiceKey": "00"
+        }
+      },
+      {
+        "fields": {
+          "costKey": "228",
+          "costLabel": "Wartung Wärmepumpe 2025",
+          "costScope": "E",
+          "fuelSeq": 1,
+          "gross": 280.0,
+          "invoiceDate": "2025-09-10",
+          "laborAmount": 196.0,
+          "net": 235.29,
+          "taxServiceKey": "13"
+        }
+      }
+    ],
+    "L": [
+      {
+        "fields": {
+          "billingPeriod": "2025-01-01/2025-12-31",
+          "city": "Heidelberg",
+          "laborFlag": 1,
+          "objectNo": "Real - Wärmepum",
+          "postalCode": "69115",
+          "riskFlag": 0,
+          "street": "Wärmepumpenweg 5",
+          "totalArea": 150.0,
+          "vatMode": 3,
+          "weg": 0
+        }
+      }
+    ],
+    "M": [
+      {
+        "fields": {
+          "addressFlag": 1,
+          "allocation1Key": "035",
+          "allocation1Shares": 2.0,
+          "changeFeeFlag": 0,
+          "clientRef": "00000000001120251231",
+          "heatingShares": 100.0,
+          "heatingSharesUnit": "010",
+          "hotWaterShares": 100.0,
+          "hotWaterSharesUnit": "010",
+          "occupancyPeriod": "2025-01-01/2025-12-31",
+          "providerRef": "1280000030001",
+          "riskFlag": 0,
+          "userCity": "Heidelberg",
+          "userName1": "Familie Ostermann",
+          "userPostalCode": "69115",
+          "userStreet": "Wärmepumpenweg 5",
+          "vacancyFlag": 0,
+          "vatFlag": 0
+        }
+      },
+      {
+        "fields": {
+          "addressFlag": 1,
+          "allocation1Key": "035",
+          "allocation1Shares": 1.0,
+          "changeFeeFlag": 0,
+          "clientRef": "00000000001220251231",
+          "heatingShares": 50.0,
+          "heatingSharesUnit": "010",
+          "hotWaterShares": 50.0,
+          "hotWaterSharesUnit": "010",
+          "occupancyPeriod": "2025-01-01/2025-12-31",
+          "providerRef": "1280000030002",
+          "riskFlag": 0,
+          "userCity": "Heidelberg",
+          "userName1": "Tim Reuter",
+          "userPostalCode": "69115",
+          "userStreet": "Wärmepumpenweg 5",
+          "vacancyFlag": 0,
+          "vatFlag": 0
+        }
+      }
+    ]
+  },
+  "standard_version": "03.10"
+}

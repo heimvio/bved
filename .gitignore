@@ -10,3 +10,9 @@ coverage/
 npm-debug.log*
 .vscode/
 .idea/
+
+# bved specifications and everything generated from them stay out of this repository
+/specs/
+/generated/
+*.openapi.yaml
+*.openapi.json

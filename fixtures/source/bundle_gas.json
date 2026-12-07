@@ -1,0 +1,218 @@
+{
+  "version": 1,
+  "source": {
+    "kind": "bved",
+    "files": [
+      {
+        "name": "DTM310_20260115103000000.DAT",
+        "sha256": "5a3206bd6949859fd9a2d28e481327828c59fc4e694877f76a2e44413222afc8",
+        "kind": "bved",
+        "standardVersion": "03.10"
+      },
+      {
+        "name": "DTK310_20260115103000000.DAT",
+        "sha256": "9e60a630c21457cca5a7969b2317428ee9bdb8bfe721b9cca25c43dba1e57e1b",
+        "kind": "bved",
+        "standardVersion": "03.10"
+      }
+    ]
+  },
+  "property": {
+    "externalRef": "Real - Gas",
+    "street": "Gasstraße 12",
+    "postalCode": "69115",
+    "city": "Heidelberg",
+    "customerNo": "12801",
+    "providerKey": "33",
+    "propertyNo": "128000001",
+    "billingPeriod": {
+      "start": "2025-01-01",
+      "end": "2025-12-31"
+    },
+    "weg": false,
+    "vatMode": "gross",
+    "riskAllocationPct": null,
+    "totalArea": 150,
+    "source": {
+      "file": "DTM310_20260115103000000.DAT",
+      "row": 1
+    }
+  },
+  "units": [
+    {
+      "externalRef": "00000000001120251231",
+      "shares": [
+        {
+          "category": "heating",
+          "unitKey": "010",
+          "value": 100
+        },
+        {
+          "category": "hot_water",
+          "unitKey": "010",
+          "value": 100
+        }
+      ],
+      "source": {
+        "file": "DTM310_20260115103000000.DAT",
+        "row": 2
+      },
+      "bvedUnitNo": 1,
+      "areaSqm": 100
+    },
+    {
+      "externalRef": "00000000001220251231",
+      "shares": [
+        {
+          "category": "heating",
+          "unitKey": "010",
+          "value": 50
+        },
+        {
+          "category": "hot_water",
+          "unitKey": "010",
+          "value": 50
+        }
+      ],
+      "source": {
+        "file": "DTM310_20260115103000000.DAT",
+        "row": 3
+      },
+      "bvedUnitNo": 2,
+      "areaSqm": 50
+    }
+  ],
+  "occupancies": [
+    {
+      "unitRef": "00000000001120251231",
+      "externalRef": "00000000001120251231",
+      "kind": "tenant",
+      "names": [
+        "Familie Wagner"
+      ],
+      "address": {
+        "street": "Gasstraße 12",
+        "postalCode": "69115",
+        "city": "Heidelberg"
+      },
+      "from": "2025-01-01",
+      "to": null,
+      "persons": 2,
+      "source": {
+        "file": "DTM310_20260115103000000.DAT",
+        "row": 2
+      }
+    },
+    {
+      "unitRef": "00000000001220251231",
+      "externalRef": "00000000001220251231",
+      "kind": "tenant",
+      "names": [
+        "Lena Hoffmann"
+      ],
+      "address": {
+        "street": "Gasstraße 12",
+        "postalCode": "69115",
+        "city": "Heidelberg"
+      },
+      "from": "2025-01-01",
+      "to": null,
+      "persons": 1,
+      "source": {
+        "file": "DTM310_20260115103000000.DAT",
+        "row": 3
+      }
+    }
+  ],
+  "fuels": [
+    {
+      "fuelKey": "194",
+      "seq": 1,
+      "quantity": null,
+      "calorificValue": null,
+      "startStockDate": null,
+      "startStock": null,
+      "startStockGross": null,
+      "startStockNet": null,
+      "endStockDate": null,
+      "endStock": null,
+      "endStockGross": null,
+      "endStockNet": null,
+      "hotWaterTemp": 60,
+      "hotWaterVolume": 40,
+      "hotWaterPct": 20,
+      "meterNo": "RG-GAS-WMZ",
+      "meterStart": 0,
+      "meterEnd": 30000,
+      "meterConsumption": 30000,
+      "primaryEnergyFactor": null,
+      "source": {
+        "file": "DTK310_20260115103000000.DAT",
+        "row": 1
+      }
+    }
+  ],
+  "costs": [
+    {
+      "costKey": "203",
+      "gross": 3000,
+      "net": 2521.01,
+      "vatRate": 19,
+      "laborAmount": null,
+      "taxServiceKey": "00",
+      "invoiceDate": "2025-12-31",
+      "fuelKey": "194",
+      "fuelSeq": 1,
+      "quantity": 30000,
+      "co2Kg": 5442,
+      "emissionKind": "02",
+      "co2Factor": 0.1814,
+      "co2CostGross": 356.18,
+      "co2CostNet": 299.31,
+      "scope": "E",
+      "source": {
+        "file": "DTK310_20260115103000000.DAT",
+        "row": 2
+      }
+    },
+    {
+      "costKey": "228",
+      "label": "Heizungswartung Gastherme",
+      "gross": 150,
+      "net": 126.05,
+      "vatRate": 19,
+      "laborAmount": 90,
+      "taxServiceKey": "13",
+      "invoiceDate": "2025-10-15",
+      "fuelKey": "194",
+      "fuelSeq": 1,
+      "quantity": null,
+      "co2Kg": null,
+      "scope": "E",
+      "source": {
+        "file": "DTK310_20260115103000000.DAT",
+        "row": 3
+      }
+    },
+    {
+      "costKey": "228",
+      "label": "Schornsteinfeger 2025 (Ke",
+      "gross": 90,
+      "net": 75.63,
+      "vatRate": 19,
+      "laborAmount": 90,
+      "taxServiceKey": "13",
+      "invoiceDate": "2025-11-20",
+      "fuelKey": "194",
+      "fuelSeq": 1,
+      "quantity": null,
+      "co2Kg": null,
+      "scope": "E",
+      "source": {
+        "file": "DTK310_20260115103000000.DAT",
+        "row": 4
+      }
+    }
+  ],
+  "findings": []
+}

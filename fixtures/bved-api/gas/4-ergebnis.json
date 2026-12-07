@@ -1,0 +1,272 @@
+{
+  "billingunitMscnumber": "100000001",
+  "billingdate": "2026-01-15",
+  "billingperiod": {
+    "from": "2025-01-01",
+    "to": "2025-12-31",
+    "updated": "2026-01-15T10:30:00Z"
+  },
+  "individualbillingresults": [
+    {
+      "residentialunitMscnumber": "0001",
+      "billingrecipient": {
+        "partnerPmnumber": "00000000001120251231",
+        "name": "Familie Wagner"
+      },
+      "usageperiod": {
+        "from": "2025-01-01",
+        "to": "2025-12-31"
+      },
+      "billingbalances": [
+        {
+          "costblock": "HOT_WATER",
+          "totalcosts": {
+            "amounts": {
+              "grossamount": 503.98,
+              "netamount": 429.16
+            }
+          },
+          "balances": {
+            "amounts": {
+              "grossamount": 503.98,
+              "netamount": 429.16
+            }
+          }
+        },
+        {
+          "costblock": "HEATING",
+          "totalcosts": {
+            "amounts": {
+              "grossamount": 1518.71,
+              "netamount": 1276.22
+            }
+          },
+          "balances": {
+            "amounts": {
+              "grossamount": 1518.71,
+              "netamount": 1276.22
+            }
+          }
+        },
+        {
+          "costblock": "COLD_WATER",
+          "totalcosts": {
+            "amounts": {
+              "grossamount": 200,
+              "netamount": 186.92
+            }
+          },
+          "balances": {
+            "amounts": {
+              "grossamount": 200,
+              "netamount": 186.92
+            }
+          }
+        }
+      ],
+      "consumptions": [
+        {
+          "service": "HOT_WATER",
+          "amount": 30,
+          "unitofmeasure": "M3",
+          "readingtype": "READING"
+        },
+        {
+          "service": "HEATING",
+          "amount": 18000,
+          "unitofmeasure": "KWH",
+          "readingtype": "READING"
+        },
+        {
+          "service": "COLD_WATER",
+          "amount": 100,
+          "unitofmeasure": "M3",
+          "readingtype": "READING"
+        }
+      ],
+      "wagecosts": [
+        {
+          "costkey": "6.2.7",
+          "costtext": "Heizungswartung Gastherme",
+          "amounts": {
+            "grossamount": 150
+          },
+          "totalwageamount": {
+            "amount": 90,
+            "wagetype": "PAR35A_ABS3"
+          },
+          "individualwageamount": {
+            "amount": 57.69,
+            "wagetype": "PAR35A_ABS3"
+          }
+        },
+        {
+          "costkey": "6.2.7",
+          "costtext": "Schornsteinfeger 2025 (Ke",
+          "amounts": {
+            "grossamount": 90
+          },
+          "totalwageamount": {
+            "amount": 90,
+            "wagetype": "PAR35A_ABS3"
+          },
+          "individualwageamount": {
+            "amount": 57.69,
+            "wagetype": "PAR35A_ABS3"
+          }
+        }
+      ],
+      "co2costs": {
+        "allocatedcosts": {
+          "amounts": {
+            "grossamount": 114.15
+          }
+        },
+        "unallocatedcosts": {
+          "amounts": {
+            "grossamount": 114.15
+          }
+        }
+      },
+      "billingdocuments": [
+        {
+          "number": 1,
+          "doctype": "HKA-E",
+          "filename": "HKA_100000001_0001_20251231.pdf",
+          "id": "HKA_100000001_0001_20251231.pdf"
+        }
+      ]
+    },
+    {
+      "residentialunitMscnumber": "0002",
+      "billingrecipient": {
+        "partnerPmnumber": "00000000001220251231",
+        "name": "Lena Hoffmann"
+      },
+      "usageperiod": {
+        "from": "2025-01-01",
+        "to": "2025-12-31"
+      },
+      "billingbalances": [
+        {
+          "costblock": "HOT_WATER",
+          "totalcosts": {
+            "amounts": {
+              "grossamount": 188.41,
+              "netamount": 160.21
+            }
+          },
+          "balances": {
+            "amounts": {
+              "grossamount": 188.41,
+              "netamount": 160.21
+            }
+          }
+        },
+        {
+          "costblock": "HEATING",
+          "totalcosts": {
+            "amounts": {
+              "grossamount": 930.82,
+              "netamount": 782.2
+            }
+          },
+          "balances": {
+            "amounts": {
+              "grossamount": 930.82,
+              "netamount": 782.2
+            }
+          }
+        },
+        {
+          "costblock": "COLD_WATER",
+          "totalcosts": {
+            "amounts": {
+              "grossamount": 80,
+              "netamount": 74.77
+            }
+          },
+          "balances": {
+            "amounts": {
+              "grossamount": 80,
+              "netamount": 74.77
+            }
+          }
+        }
+      ],
+      "consumptions": [
+        {
+          "service": "HOT_WATER",
+          "amount": 10,
+          "unitofmeasure": "M3",
+          "readingtype": "READING"
+        },
+        {
+          "service": "HEATING",
+          "amount": 12000,
+          "unitofmeasure": "KWH",
+          "readingtype": "READING"
+        },
+        {
+          "service": "COLD_WATER",
+          "amount": 40,
+          "unitofmeasure": "M3",
+          "readingtype": "READING"
+        }
+      ],
+      "wagecosts": [
+        {
+          "costkey": "6.2.7",
+          "costtext": "Heizungswartung Gastherme",
+          "amounts": {
+            "grossamount": 150
+          },
+          "totalwageamount": {
+            "amount": 90,
+            "wagetype": "PAR35A_ABS3"
+          },
+          "individualwageamount": {
+            "amount": 32.31,
+            "wagetype": "PAR35A_ABS3"
+          }
+        },
+        {
+          "costkey": "6.2.7",
+          "costtext": "Schornsteinfeger 2025 (Ke",
+          "amounts": {
+            "grossamount": 90
+          },
+          "totalwageamount": {
+            "amount": 90,
+            "wagetype": "PAR35A_ABS3"
+          },
+          "individualwageamount": {
+            "amount": 32.31,
+            "wagetype": "PAR35A_ABS3"
+          }
+        }
+      ],
+      "co2costs": {
+        "allocatedcosts": {
+          "amounts": {
+            "grossamount": 63.93
+          }
+        },
+        "unallocatedcosts": {
+          "amounts": {
+            "grossamount": 63.93
+          }
+        }
+      },
+      "billingdocuments": [
+        {
+          "number": 1,
+          "doctype": "HKA-E",
+          "filename": "HKA_100000001_0002_20251231.pdf",
+          "id": "HKA_100000001_0002_20251231.pdf"
+        }
+      ]
+    }
+  ],
+  "totalbillingresult": {}
+}

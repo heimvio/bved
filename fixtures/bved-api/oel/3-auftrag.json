@@ -1,0 +1,157 @@
+{
+  "periodTo": "2025-12-31",
+  "body": {
+    "currency": "EUR",
+    "expectedvat": "GROSS",
+    "energysources": [
+      {
+        "begin": "2025-01-01",
+        "end": "2025-12-31",
+        "energysourcetype": "LIGHT_FUEL_OIL",
+        "caloricvalue": 10,
+        "stock": [
+          {
+            "cost": {
+              "key": "6.0.4"
+            },
+            "type": "INITIAL",
+            "date": "2025-01-01",
+            "quantity": 4000,
+            "unit": "LTR",
+            "amounts": {
+              "grossamount": 3600,
+              "vatamount": 574.79,
+              "netamount": 3025.21,
+              "vatrate": 19
+            }
+          },
+          {
+            "cost": {
+              "key": "6.0.4"
+            },
+            "type": "REMAINING",
+            "date": "2025-12-31",
+            "quantity": -3000,
+            "unit": "LTR",
+            "amounts": {
+              "grossamount": -3050,
+              "vatamount": -486.97,
+              "netamount": -2563.03,
+              "vatrate": 19
+            }
+          }
+        ],
+        "energysourceinvoices": [
+          {
+            "cost": {
+              "key": "6.0.1",
+              "text": "Brennstoffverbrauch"
+            },
+            "quantity": 1000,
+            "invoicedate": "2025-03-01",
+            "amounts": {
+              "grossamount": 1200,
+              "vatamount": 191.6,
+              "netamount": 1008.4,
+              "vatrate": 19
+            },
+            "unit": "LTR",
+            "co2emission": {
+              "factor": 0.266,
+              "quantity": 2660,
+              "cost": {
+                "grossamount": 174.1,
+                "vatamount": 27.8,
+                "netamount": 146.3,
+                "vatrate": 19
+              }
+            }
+          },
+          {
+            "cost": {
+              "key": "6.0.1",
+              "text": "Brennstoffverbrauch"
+            },
+            "quantity": 1000,
+            "invoicedate": "2025-09-01",
+            "amounts": {
+              "grossamount": 1300,
+              "vatamount": 207.56,
+              "netamount": 1092.44,
+              "vatrate": 19
+            },
+            "unit": "LTR",
+            "co2emission": {
+              "factor": 0.266,
+              "quantity": 2660,
+              "cost": {
+                "grossamount": 174.1,
+                "vatamount": 27.8,
+                "netamount": 146.3,
+                "vatrate": 19
+              }
+            }
+          }
+        ]
+      }
+    ],
+    "co2configuration": {
+      "condominium": false,
+      "totalfloorspace": 150
+    },
+    "billingrecipients": [
+      {
+        "residentialunitMscnumber": "0001",
+        "partnerPmnumber": "00000000001120251231",
+        "validfrom": "2025-01-01",
+        "validto": "2025-12-31",
+        "allocations": [
+          {
+            "key": "V02.01",
+            "value": 100,
+            "description": "m2 Wohnfläche"
+          },
+          {
+            "key": "V02.03",
+            "value": 100,
+            "description": "m2 Wohnfläche"
+          },
+          {
+            "key": "V03.06",
+            "value": 2,
+            "description": "Personen"
+          }
+        ],
+        "riskallocation": false,
+        "vatdisplay": "NO_VAT_DISPLAY",
+        "allocatebillingrecipientchangefee": false
+      },
+      {
+        "residentialunitMscnumber": "0002",
+        "partnerPmnumber": "00000000001220251231",
+        "validfrom": "2025-01-01",
+        "validto": "2025-12-31",
+        "allocations": [
+          {
+            "key": "V02.01",
+            "value": 50,
+            "description": "m2 Wohnfläche"
+          },
+          {
+            "key": "V02.03",
+            "value": 50,
+            "description": "m2 Wohnfläche"
+          },
+          {
+            "key": "V03.06",
+            "value": 1,
+            "description": "Personen"
+          }
+        ],
+        "riskallocation": false,
+        "vatdisplay": "NO_VAT_DISPLAY",
+        "allocatebillingrecipientchangefee": false
+      }
+    ]
+  }
+}
